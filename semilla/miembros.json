@@ -1,0 +1,12 @@
+[
+  { "nombre": "Dra. Claudia Anchique Santos", "cargo": "Directora", "pais": "Colombia", "directiva": true },
+  { "nombre": "Dr. Juan Uriona Villarroel", "pais": "Bolivia" },
+  { "nombre": "Dra. Graciela Gonzalez", "pais": "Paraguay" },
+  { "nombre": "Dra. Paula Soto Parada", "pais": "Chile" },
+  { "nombre": "Dra. Rosalía Fernández Coronado", "pais": "Perú" },
+  { "nombre": "Dr. Gerard Burdiat", "pais": "Uruguay" },
+  { "nombre": "Dr. Arthur Herdy", "pais": "Brasil" },
+  { "nombre": "Dra. Cecilia Ceballos", "pais": "Argentina" },
+  { "nombre": "Dra. Carmen Pérez Terzic", "pais": "Estados Unidos" },
+  { "nombre": "Dr. Francisco López Jiménez", "pais": "Estados Unidos" }
+]

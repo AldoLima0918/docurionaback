@@ -1,0 +1,4458 @@
+[
+ {
+  "slug": "historia",
+  "titulo": "Historia",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "linea",
+    "titulo": "",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Fundación SIAC",
+      "detalle": "1944",
+      "texto": "La Sociedad Interamericana de Cardiología (SIAC) se fundó en México el 18 de abril de 1944, resultado de la mente visionaria del Maestro Ignacio Chávez. En ese año al inaugurarse en la Ciudad de México el Instituto Nacional de Cardiología, su fundador y director, el Dr. Ignacio Chávez, invitó a la ceremonia a distinguidos cardiólogos de Norte, Centro y Sur América y el Caribe.",
+      "pais": "",
+      "imagen": "Imagen-1.webp",
+      "url": null
+     },
+     {
+      "titulo": "Primer Congreso Interamericano",
+      "detalle": "1944",
+      "texto": "Después de un intercambio provechoso por dos días, se expresó que dicha reunión había constituido, de hecho, un Congreso Interamericano y sugirió reconocerlo como tal. Los asistentes así lo recordaron y decidieron que se formara la Sociedad Interamericana de Cardiología y que dicha reunión constituyese el primer Congreso Interamericano de Cardiología. Se decidió, además, delegar en el Dr. Ignacio Chávez que redactara los estatutos de la Sociedad y que convocara a otro Congreso Interamericano de Cardiología en la Ciudad de México cuando terminara la guerra mundial. En forma unánime se eligió al Dr. Ignacio Chávez como el presidente de la Sociedad Interamericana de Cardiología.",
+      "pais": "",
+      "imagen": "Imagen-2.webp",
+      "url": null
+     },
+     {
+      "titulo": "Tercer Congreso Interamericano",
+      "detalle": "1948",
+      "texto": "El 13-17 de Junio de 1948 se celebró en la ciudad de Chicago, Illinois (Estados Unidos) el tercer congreso Interamericano de cardiología presidido por el Dr. Louis N. Katz, luego de este congreso, se decidió celebrar los congresos interamericanos cada 4 años.",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Congresos",
+      "detalle": "1997",
+      "texto": "Desde el año 1997, se decidió celebrar los congresos interamericanos cada 2 años, siendo el congreso siguiente el XVII en la ciudad de Buenos Aires (1999)",
+      "pais": "",
+      "imagen": "Imagen-3.webp",
+      "url": null
+     },
+     {
+      "titulo": "Primera Presidente mujer",
+      "detalle": "2004",
+      "texto": "El año 2004, por primera vez la SIAC contó con una presidente mujer, la Dra. Ruth Collins Nakai, de Canadá. La siguió la Dra. Marcia Barbosa de Brasil en el año 2013.",
+      "pais": "",
+      "imagen": "Imagen-4.webp",
+      "url": null
+     },
+     {
+      "titulo": "Consejos Científicos",
+      "detalle": "2017",
+      "texto": "Desde el año 2017 se crearon numerosos consejos científicos, reuniendo numerosos colegas de diferentes partes de América, con un crecimiento en las actividades educativas y de investigación.",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "SIAComunidad",
+      "detalle": "2018",
+      "texto": "En el año 2018, bajo la coordinación del Dr. Ricardo López Santi (Argentina) inició sus actividades el consejo SIAComunidad, un grupo de trabajo destinado a la comunidad no médica, generando actividades educativas y de concientización para toda la comunidad de América.",
+      "pais": "",
+      "imagen": "Imagen-5.webp",
+      "url": null
+     },
+     {
+      "titulo": "Congreso anual",
+      "detalle": "2019",
+      "texto": "En el año 2019, El congreso Interamericano de celebró en la Ciudad de Punta Cana, República Dominicana, en conjunto con el congreso de la Sociedad Dominicana de Cardiología. A partir de este congreso, se implementaron dos modificaciones, la primera, realizar el congreso interamericano de manera anual, y la segunda, organizar el congreso interamericano de manera independiente del congreso nacional de la sociedad local.",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Congreso virtual",
+      "detalle": "2020",
+      "texto": "En el año 2020 y 2021, bajo la presidencia del Dr. Fernando Wyss (Guatemala), y por la pandemia COVID-19, el congreso interamericano se llevó delante de manera virtual, siendo un éxito en convocatoria y asistencia de colegas de toda América.",
+      "pais": "",
+      "imagen": "Imagen-6.webp",
+      "url": null
+     },
+     {
+      "titulo": "Congreso presencial en Miami",
+      "detalle": "2022",
+      "texto": "En el año 2022, en la ciudad de Miami, se llevó adelante el primer congreso presencial organizado por SIAC.",
+      "pais": "",
+      "imagen": "Imagen-7.webp",
+      "url": null
+     },
+     {
+      "titulo": "En la actualidad",
+      "detalle": "2025",
+      "texto": "La sociedad continúa creciendo en actividades educativas, de investigación, lo cual se ve reflejado en la calidad y asistencia de sus congresos anuales.",
+      "pais": "",
+      "imagen": "Imagen-8.webp",
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Presidentes",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Carl J. Wiggers",
+      "detalle": "1956-1960",
+      "texto": "",
+      "pais": "Estados Unidos",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Edgar Magalhaes",
+      "detalle": "1960-1964",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Paul David",
+      "detalle": "1964-1968",
+      "texto": "",
+      "pais": "Canadá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Augusto Mispireta",
+      "detalle": "1968-1972",
+      "texto": "",
+      "pais": "Perú",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "John J. Sampson",
+      "detalle": "1972-1976",
+      "texto": "",
+      "pais": "Estados Unidos",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Eduardo Hirshhaut",
+      "detalle": "1976-1980",
+      "texto": "",
+      "pais": "Venezuela",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Mario R. García-Palmieri",
+      "detalle": "1980-1985",
+      "texto": "",
+      "pais": "Puerto Rico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Bernardo Boskis",
+      "detalle": "1985-1989",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Mario Maranhao",
+      "detalle": "1989-1993",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Thomas J. Ryan",
+      "detalle": "1993-1996",
+      "texto": "",
+      "pais": "Estados Unidos",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Edgardo Escobar",
+      "detalle": "1996-1998",
+      "texto": "",
+      "pais": "Chile",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Mario R. García-Palmieri",
+      "detalle": "1998-2000",
+      "texto": "",
+      "pais": "Puerto Rico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Horacio Faella",
+      "detalle": "2000-2002",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Bey Mario Lombana",
+      "detalle": "2002-2004",
+      "texto": "",
+      "pais": "Panamá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Ruth Collins Nakai",
+      "detalle": "2004-2006",
+      "texto": "",
+      "pais": "Canadá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Marco Martínez Ríos",
+      "detalle": "2006-2007",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Ocar Alvarado",
+      "detalle": "2007-2009",
+      "texto": "",
+      "pais": "Perú",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Wistremundo Dones",
+      "detalle": "2009-2011",
+      "texto": "",
+      "pais": "Puerto Rico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Daniel J. Piñeiro",
+      "detalle": "2011-2013",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Marcia Barbosa",
+      "detalle": "2013-2015",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Diego Delgado",
+      "detalle": "2015-2017",
+      "texto": "",
+      "pais": "Canadá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Gustavo Restrepo",
+      "detalle": "2017-2019",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Fernando S. Wyss Quintana",
+      "detalle": "2019-2021",
+      "texto": "",
+      "pais": "Guatemala",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Alvaro Sosa Liprandi",
+      "detalle": "2021-2023",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Adrián Baranchuk",
+      "detalle": "2023-2025",
+      "texto": "",
+      "pais": "Canadá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Ana Munera",
+      "detalle": "2025-2026",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "mision-y-vision",
+  "titulo": "Misión y visión",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<h2>Misión</h2>\n<p>Congregar a las<strong> Sociedades de Cardiología de las Américas</strong> para promover el progreso de la especialidad, la colaboración interdisciplinaria e intersectorial para el cuidado de la salud cardiovascular de la comunidad.</p>\n<img src=\"semilla:imagen01-b-1024x683.webp\" alt=\"\">\n<img src=\"semilla:mision-b-1024x683.webp\" alt=\"\">\n<h2>Visión</h2>\n<p>Ser el referente de las sociedades cardiovasculares de los países de las Américas en investigación, educación y prevención cardiovascular.</p>\n",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Valores",
+    "contenido": "<ul><li>Ética</li><li>Excelencia</li><li>Transparencia</li><li>Colaboración</li><li>Inclusión</li><li>Equidad</li><li>Diversidad</li></ul>",
+    "items": []
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "mesa-directiva",
+  "titulo": "Mesa directiva",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<p>La Sociedad Interamericana de Cardiología (SIAC) se fundó en México el 18 de abril de 1944, resultado de la mente visionaria del Maestro Ignacio Chávez. En ese año al inaugurarse en la Ciudad de México el Instituto Nacional de Cardiología, su fundador y director, el Dr. Ignacio Chávez, invitó a la ceremonia a distinguidos cardiólogos de Norte, Centro y Sur América y el Caribe.</p><p>En la actualidad existen 27 sociedades profesionales nacionales de cardiología miembros de la SIAC que congregan a más de 40 mil cardiólogos.</p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Ricardo López Santi",
+      "detalle": "Presidente",
+      "texto": "presidencia.siac@siacardio.com",
+      "pais": "Argentina",
+      "imagen": "LopezSanti.webp",
+      "url": null
+     },
+     {
+      "titulo": "Dr. Vladimir Ullauri",
+      "detalle": "Presidente Electo",
+      "texto": "",
+      "pais": "Ecuador",
+      "imagen": "vladimir.webp",
+      "url": null
+     },
+     {
+      "titulo": "Dra. Ana G. Múnera Echeverri",
+      "detalle": "Presidente Inmediato Anterior",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": "Munera.webp",
+      "url": null
+     },
+     {
+      "titulo": "Dr. Weimar Kunz Seba Barroso",
+      "detalle": "Secretario",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": "weimar.webp",
+      "url": null
+     },
+     {
+      "titulo": "Dra. Gabriela Borrayo",
+      "detalle": "Tesorera",
+      "texto": "",
+      "pais": "México",
+      "imagen": "Borrayo.webp",
+      "url": null
+     },
+     {
+      "titulo": "Dr. Osiris Valdez",
+      "detalle": "Prosecretario",
+      "texto": "",
+      "pais": "Rep. Dominicana",
+      "imagen": "Osiris.webp",
+      "url": null
+     },
+     {
+      "titulo": "Ing. Araceli Delgado",
+      "detalle": "CEO",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": "Araceli.webp",
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Vicepresidentes",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Juan López Matei",
+      "detalle": "Vicepresidente",
+      "texto": "",
+      "pais": "EUA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Claudia Almonte",
+      "detalle": "Vicepresidente",
+      "texto": "",
+      "pais": "R. Dominicana",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Temistocles Díaz",
+      "detalle": "Vicepresidente",
+      "texto": "",
+      "pais": "Panamá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Marco A. Rodas",
+      "detalle": "Vicepresidente",
+      "texto": "",
+      "pais": "Guatemala",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Maximiliano Quiroga",
+      "detalle": "Vicepresidente",
+      "texto": "",
+      "pais": "Bolivia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Denylson Albuquerque",
+      "detalle": "Vicepresidente",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Gustavo Escalada",
+      "detalle": "Vicepresidente",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Josefina Feijoo",
+      "detalle": "Vicepresidente",
+      "texto": "",
+      "pais": "Venezuela",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Vocales",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Marisa Crespo Leiro",
+      "detalle": "Vocal representante de Sociedades Extracontinentales",
+      "texto": "",
+      "pais": "España",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Jaime Rodríguez",
+      "detalle": "Vocal representante de SISIAC",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Grupos de trabajo",
+    "contenido": "<h3>SIAC Advocacy</h3><p><a href=\"mailto:advocacy.siac@siacardio.com\">advocacy.siac@siacardio.com</a></p><ul><li>Dr. Ricardo López Santi (Argentina)</li><li>Dra. María Inés Sosa Liprandi (Argentina)</li></ul><h3>Unidad de Investigación SIAC</h3><p><a href=\"mailto:investigación.siac@siacardio.com\">investigación.siac@siacardio.com</a></p><ul><li>Dr. Juan Esteban Gómez (Colombia)</li></ul><h3>Bioética clínica</h3><ul><li>Dr. Gabiel d´Empaire (Estados Unidos)</li></ul><h3>SIAC Academia</h3><p><a href=\"mailto:siac.academia@siacardio.com\">siac.academia@siacardio.com</a></p><ul><li>Dra. Mildren del Sueldo (Argentina)</li><li>Dr. Carlos Ignacio Ponte Negretti (Venezuela)</li><li>Dr. Manlio Márquez Murillo (México)</li></ul><h3>Coordinación Consejos Científicos SIAC</h3><p><a href=\"mailto:consejos.siac@siacardio.com\">consejos.siac@siacardio.com</a></p><ul><li>Dra. Lucelli Yañez (México)</li><li>Dr. Víctor Rossel (Chile)</li></ul><h3>Dirección Fellows SIAC</h3><p><a href=\"mailto:fellowSIAC@siacardio.com\">fellowSIAC@siacardio.com</a></p><ul><li>Dra. Carmen Encarnación (República Dominicana)</li><li>Dr. Percy Berrospi (Perú)</li></ul><h3>Comité de nominaciones SIAC</h3><ul><li>Dr. Ricardo López Santi (Argentina)</li><li>Dr. Adrián Baranchuk (Canadá)</li><li>Dr. Juan López Matei (Estados Unidos)</li><li>Dra. Claudia Almonte (República Dominicana)</li><li>Dra. Josefina Feijoo (Venezuela)</li></ul><h3>Comité de avales</h3><p><a href=\"mailto:aval.siac@siacardio.com\">aval.siac@siacardio.com</a></p><ul><li>Dr. Ricardo López Santi (Argentina)</li><li>Dr. Vladimir Ullauri (Ecuador)</li><li>Dr. Osiris Valdez (República Dominicana)</li></ul><h3>Clínica Interamericanas</h3><ul><li>Dra. Adriana Puente (México)</li><li>Dr. Héctor Deschle (Argentina)</li></ul><p><a href=\"https://drive.google.com/file/d/15NSquBk1yx0rgF_YtlTfeswFOqLdXNOl/view?usp=drive_link\">ESTATUTOS GENERALES SIAC</a></p>",
+    "items": []
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "consejos",
+  "titulo": "Consejos científicos",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<p>La <strong>Sociedad Interamericana de Cardiología</strong> es una sociedad de sociedades de cardiología de toda América, y una de sus prioridades, es la difusión y prevención de las enfermedades cardiovasculares.</p><p>Para ello, contamos con 21 consejos científicos, grupos de trabajo en diferentes especialidades de la cardiología, conformados por colegas expertos de todo el continente.</p><p>En esta sección podrá encontrar información de cada uno de los consejos científicos que conforman SIAC, su estructura, plan de trabajo y estatutos, como así también parte de su actividad científica.</p>\n<p><a href=\"https://drive.google.com/file/d/1HkwD_gqg7s60WyE5FTsBlj6J7_mTuRDM/view?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\">Descargar Reglamento interno</a></p>\n<p>Si Ud. se encuentra interesado en participar de alguno de los mismos, envíe su solicitud a <strong><a href=\"mailto:consejos.siac@siacardio.com\" target=\"_blank\" rel=\"noopener noreferrer\">consejos.siac@siacardio.com</a></strong></p>",
+    "items": []
+   },
+   {
+    "tipo": "consejos",
+    "titulo": "",
+    "contenido": "",
+    "items": []
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "sisiac",
+  "titulo": "SISIAC",
+  "resumen": "Asociación de Ecocardiografía de la Sociedad Interamericana de cardiología",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<p><img src=\"semilla:logos-consejos-sisiac-01-590x360.webp\" alt=\"\"></p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Jaime Rodríguez Plazas",
+      "detalle": "Presidente",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Ana Camarozano",
+      "detalle": "VicePresidente",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. José María Hernández Hernández",
+      "detalle": "Past-president",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<p>Sitio web oficial: <a href=\"http://www.sisiac.org\">www.sisiac.org</a></p><p><img src=\"semilla:SISIAC-768x960.webp\" alt=\"\"></p>",
+    "items": []
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "sociedades-cientificas-miembro",
+  "titulo": "Sociedades científicas miembro",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<p><strong>La Sociedad Interamericana de Cardiología (SIAC)</strong> es una sociedad continental que nuclea a las sociedades nacionales de cada país de las Américas. </p><p>En la actualidad existen 28 sociedades profesionales nacionales de cardiología miembros de la SIAC que congregan a más de 40 mil cardiólogos.</p>\n<img src=\"semilla:img-01-1024x717.webp\" alt=\"\">\n",
+    "items": []
+   },
+   {
+    "tipo": "logos",
+    "titulo": "Miembros",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Sociedad Boliviana de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades1.webp",
+      "url": null
+     },
+     {
+      "titulo": "Caribbean Cardiac Society",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades2.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Argentina de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "SAC_blanco_transparente_500-1.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Dominicana de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades4.webp",
+      "url": null
+     },
+     {
+      "titulo": "Asociación Guatemalteca de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades5.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Puertorriqueña de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades7.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Mexicana de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades08.webp",
+      "url": null
+     },
+     {
+      "titulo": "Asociación Costarricense de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades09.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Colombiana de Cardiología y Cirugía Cardiovascular",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades10.webp",
+      "url": null
+     },
+     {
+      "titulo": "Asociación Nacional de Cardiólogos de México",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades11.webp",
+      "url": null
+     },
+     {
+      "titulo": "Federación Argentina de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades12.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Peruana de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades13.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Española de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades14.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Paraguaya de Cardiología y Cirugía Cardiovascular",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades15.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Venezolana de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades16.webp",
+      "url": null
+     },
+     {
+      "titulo": "American College of Cardiology",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades17.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Uruguaya de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades18.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Panameña de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades19.webp",
+      "url": null
+     },
+     {
+      "titulo": "Asociación Salvadoreña de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades20.webp",
+      "url": null
+     },
+     {
+      "titulo": "Asociación de Cardiólogos de Nicaragua",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades21.webp",
+      "url": null
+     },
+     {
+      "titulo": "American Heart Association",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades22.webp",
+      "url": null
+     },
+     {
+      "titulo": "Asociación Hondureña de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades23.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Ecuatoriana de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades24.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Chilena de Cardiología y Cirugía Cardiovascular",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades25.webp",
+      "url": null
+     },
+     {
+      "titulo": "",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades26.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedad Cubana de Cardiología",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades27.webp",
+      "url": null
+     },
+     {
+      "titulo": "Sociedade Brasileira de Cardiologia",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": "sociedades28.webp",
+      "url": null
+     }
+    ]
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "estructura-organizacional",
+  "titulo": "Estructura organizacional",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<h3>Dirección Ejecutiva</h3><ul><li><strong>Ing. Araceli Delgado Vallejo</strong> – Directora Ejecutiva</li></ul>\n<h3>Área Científica (SIAC Academia, Consejos Científicos)</h3><ul><li><strong>Estefanía Cruz</strong> – Coordinadora Científica</li><li><strong>Revista Interamericana de Cardiología (RIAC)</strong><br />  • <strong>Dra. Lucrecia Burgos</strong> – Coeditora en Jefe<br />  • <strong>Dr. Ezequiel Zaidel</strong> – Coeditor en Jefe</li></ul>\n<h3>Área Administrativa (Servicios Contables y Legales)</h3><ul><li><strong>Janeth Chávez</strong> – Coordinadora Administrativa</li></ul>\n<h3>Área de Comunicación</h3><ul><li><strong>Dr. Gonzalo Pérez</strong>   – Director de Comunicaciones</li><li><strong>Brenda Alarcón</strong> – Coordinadora Imagen y Comunicación</li></ul>\n<h3>Página Web, Redes Sociales y Tecnología</h3><ul><li><strong>Lic. Francisco Delgado</strong> – Responsable de Web y Tecnología</li></ul>",
+    "items": []
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "fellows",
+  "titulo": "Fellowship",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<img src=\"semilla:fellow.webp\" alt=\"\">\n<h3>Guía de aplicación para la categoría de FELLOW SIAC</h3>\n<h2>Membresía (Fellowship) de la Sociedad Interamericana de Cardiología FSIAC</h2>\n<p>Los miembros de las Sociedades que forman parte de la Sociedad Interamericana de Cardiología son automáticamente considerados miembros plenos de la SIAC. Sin desmedro de ello el Comité Ejecutivo ha creado una nueva categoría en su membresía: Fellow SIAC.</p><p>El nombramiento de <em>Fellow de la Sociedad Interamericana de Cardiología (FSIAC) </em>será otorgado a personas miembros de sociedades médicas relacionadas con la medicina cardiovascular, como reconocimiento formal a suslogros profesionales, entendiendo al mismo como una distinción académica.</p><p>La selección de los médicos para ser admitidos en la categoría de Fellow será basada en sus credencialesprofesionales, logros en investigación y enseñanza así como aquellos aportes brindados a la comunidad enmedicina cardiovascular.  Aquellos que reciban este nombramiento podrán utilizar el acrónimo FSIAC, Fellow dela Sociedad Interamericana de Cardiología, como una designación profesional.</p><p>Los miembros de Asociaciones/Sociedades médicas no pertenecientes a la SIAC pero relacionadas con la medicina cardiovascular podrán optar para ser seleccionados para la categoría de Fellow.</p>\n<h2>Convocatoria</h2>\n<p>Los Fellows serán galardonados en una ceremonia especial durante el <strong>Congreso Interamericano de Cardiología. </strong></p><p><strong>15 agosto al 15 de Mayo se abre la nueva convocatoria a FELLOW</strong></p>\n<h2>Proceso de nominación para Fellow</h2>\n<p>Los candidatos a Fellow deberán presentar su solicitud a la Secretaría de la SIAC<br />Mail: <a href=\"mailto:fellowSIAC@siacardio.com\" target=\"_blank\" rel=\"noopener noreferrer\">fellowSIAC@siacardio.com</a></p><p>El Comité de Nominaciones las evaluará y hará las<br />recomendaciones de aprobación al Comité Ejecutivo de la SIAC.</p>\n<h2>Requisitos para aplicar al FSIAC</h2>\n<h3>De Sociedades Miembro de SIAC:</h3><p>Para calificar al nombramiento, el candidato debe estar certificado como<br />cardiólogo de adultos, cardiólogo pediatra o cirujano cardiovascular de una Asociación o Sociedad miembro de la SIAC.</p><p><strong>Los requisitos para ser nominado son los siguientes:</strong></p><p>1. Presentar copia certificada del título de médico y del diploma de especialista según corresponda.</p><p>2. El candidato debe de tener como mínimo 3 años consecutivos, sin interrupciones, de práctica profesional.</p><p>3. Tener antecedentes en investigación básica o clínica. Se requiere un mínimo de 3 publicaciones arbitradas recientes en el área de la medicina cardiovascular o tener antecedentes docentes demostrables en medicina cardiovascular o haber realizado contribuciones significativas en el ámbito de la salud pública.</p><p>4. Muestras de participación en actividades de la SIAC: conferencista, panelista y/o coordinador de mesa en el marco del congreso SIAC, publicaciones en la revista RIAC, participación en consejos o grupos de trabajo, encuestas de la SIAC, presentación de trabajos libres, sean poster, presentación de casos clínicos, certificados de participación en las actividades científicas o eventos de la SIAC.</p><p>5. Presentar Carta de solicitud y CV actualizado incluyendo publicaciones (mencionar autores, título del trabajo y nombre de la revista consignando volumen, página y fecha). No enviar copias de los artículos y/o resúmenes.</p><p>6. Evaluación por el Comité de Nominaciones y aprobación final por el Comité Ejecutivo de la SIAC.</p><p>7. Hacer el pago de una cuota anual (USD 150 dólares americanos)</p><p>8. La ceremonia de reconocimiento se realiza en el Congreso Interamericano de Cardiología</p><p><strong>Costos</strong><br />• Cuota anual: $150 (único requisito de renovación). Luego de 3 años sin la<br />renovación de la cuota se pierde el estatus de fellow SIAC</p>\n<h3>De Sociedades Científicas no Miembros de SIAC</h3><p><strong>Los requisitos para ser nominado son los siguientes:</strong></p><p>1. Presentar copia certificada del título profesional y/o del diploma de especialista según corresponda.</p><p>2. El candidato debe de tener como mínimo 3 años consecutivos, sin interrupciones, de práctica profesional.</p><p>3. Tener antecedentes en investigación básica o clínica. Se requiere un mínimo de 3 publicaciones arbitradas recientes en el área de la medicina cardiovascular o tener antecedentes docentes demostrables en medicina cardiovascular o haber realizado contribuciones significativas en el ámbito de la salud pública.</p><p>4. Muestras de participación en actividades de la SIAC: conferencista, panelista y/o coordinador de mesa en el marco del congreso SIAC, publicaciones en la revista RIAC, participación en consejos o grupos de trabajo, encuestas de la SIAC, presentación de trabajos libres, sean poster, presentación de casos clínicos, certificados de participación en las actividades científicas o eventos de la SIAC.</p><p>5. Presentar Carta de solicitud y CV actualizado incluyendo publicaciones (mencionar autores, título del trabajo y nombre de la revista consignando volumen, página y fecha). No enviar copias de los artículos y/o resúmenes.</p><p>6. Evaluación por el Comité de Nominaciones y aprobación final por el Comité Ejecutivo de la SIAC.</p><p>7. Hacer el pago de una cuota anual (USD 150 dólares americanos)</p><p>8. La ceremonia de reconocimiento se realiza en el Congreso Interamericano de Cardiología</p><p><strong>Costos</strong><br />Cuota anual: $150 (único requisito de renovación). Luego de 3 años sin la renovación<br />de la cuota se pierde el estatus de fellow SIAC</p>\n<h3>Enfermería</h3><p>Las/los enfermeros profesionales registrados en su país de origen, quienes acrediten más de 5 años de práctica profesional en el ámbito de la medicina cardiovascular, podrán aplicar a la categoría de Fellow.</p><p><strong>Los requisitos para ser nominado son los siguientes:</strong></p><p>1. Presentar copia certificada del diploma habilitante.</p><p>2. Tener antecedentes en investigación básica o clínica. Se requiere un mínimo de 3 publicaciones arbitradas recientes en el área de la medicina cardiovascular o tener antecedentes docentes demostrables en medicina cardiovascular o haber realizado contribuciones significativas en el ámbito de la salud pública.</p><p>3. Muestras de participación en actividades de la SIAC: conferencista, panelista y/o coordinador de mesa en el marco del congreso SIAC, publicaciones en la revista RIAC, participación en consejos o grupos de trabajo, encuestas de la SIAC, presentación de trabajos libres, sean poster, presentación de casos clínicos, certificados de participación en las actividades científicas o eventos de la SIAC.</p><p>4. Presentar Carta de solicitud y CV actualizado incluyendo publicaciones (mencionar autores, título del trabajo y nombre de la revista consignando volumen, página y fecha). No enviar copias de los artículos y/o resúmenes.</p><p>5. Evaluación por el Comité de Nominaciones y aprobación final por el Comité Ejecutivo de la SIAC.</p><p>6. Hacer el pago de una cuota anual (USD 75 dólares americanos)</p><p>7. La ceremonia de reconocimiento se realiza en el Congreso Interamericano de Cardiología</p><p><strong>Costos</strong><br />• Cuota anual: $75 (único requisito de renovación). Luego de 3 años sin la<br />renovación de la cuota se pierde el estatus de fellow SIAC</p>\n<h2>Procedimiento para solicitar la membresía Fellow</h2>\n<h3>Cada candidato deberá presentar:</h3>\n<h3>1. Solicitud</h3>\n<p>Llenar el formato de solicitud.</p>\n<h3>2. Cartas de Recomendación</h3>\n<p>Dos cartas de recomendación de miembros de su Asociación/ Sociedad Cardiovascular local o miembros del Board de SIAC. Una de ellas debe preferentemente ser además de un Fellow SIAC.</p>\n<h3>3. Carta del Presidente</h3>\n<p>Una carta de recomendación del Presidente de su Asociación/ Sociedad Cardiovascular local.</p>\n<h3>4. Carta de intención</h3>\n<p>Una carta de intención explicando las razones por las cuales desea postularse a recibir el FSIAC.</p>\n<p><strong>Los candidatos a Fellow deberán presentar su solicitud a la Secretaría de la SIAC ( Mail: fellowSIAC@siacardio.com ).</strong></p><p><strong> El Comité de Nominaciones las evaluará y hará las recomendaciones de aprobación al Comité Ejecutivo de la SIAC.</strong></p>\n<h2>Beneficios que otorga la membresía FSIAC</h2>\n<p>La designación por si sola habla de las contribuciones del candidato a la Medicina Cardiovascular en las Américas y pone de relieve su compromiso a la profesión.</p><p>Podrá ejercer funciones de liderazgo en la SIAC, siendo su obtención un requisito para ser elegido Director de Consejo o formar parte del Board de la Institución.</p>\n<h3>50%OFF</h3>\n<p>en la cuota de inscripción del Congreso Interamericano de Cardiología.</p>\n<h3>50%OFF</h3>\n<p>en los cursos on-line de la SIAC o actividades aranceladas.</p>\n<h3>50%OFF</h3>\n<p>en los libros editados por SIAC (ej. Libro Azul).</p>\n<h2>Paso 1</h2>\n<p>Complete el formulario On-Line</p>\n<a href=\"https://portalsiac-199aba0e4308.herokuapp.com/home\" target=\"_blank\" rel=\"noopener noreferrer\">Formulario de Inscripción</a>\n<h2>Paso 2</h2>\n<p>Una vez aprobada su solicitud enviar un mail a: <a href=\"mailto:siac@siacardio.com\" target=\"_blank\" rel=\"noopener noreferrer\">siac@siacardio.com</a> con el asunto: <strong>«Pago Fellowship»</strong> junto a su <strong>nombre completo y teléfono</strong> (Código de área +N° Movil). Luego, enviaremos un link de pago. Abone con Tarjeta de Crédito a través de <strong>OpenPay.</strong></p>\n<img src=\"semilla:OpenPay.webp\" alt=\"\">",
+    "items": []
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "academia-siac",
+  "titulo": "Academia SIAC",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "tarjetas",
+    "titulo": "Editoriales",
+    "contenido": "<p><a href=\"/siac/articulos?tema=Editoriales\">Ver más</a></p>",
+    "items": [
+     {
+      "titulo": "Anemia y deficiencia de Hierro ¿Debemos los cardiólogos involucrarnos activamente?",
+      "detalle": "Jun 6, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Webinar-hierro-banner-690x450-1.webp",
+      "url": "/siac/articulos/anemia-y-deficiencia-de-hierro-debemos-los-cardiologos-involucrarnos-activamente-2"
+     },
+     {
+      "titulo": "Enfermedad Cardiovascular en las Américas",
+      "detalle": "May 8, 2025 · Dr. Jose Patricio Lopez Lopez",
+      "texto": "",
+      "pais": "",
+      "imagen": "Enfermedad-Cardiovascular-en-las-Americas.webp",
+      "url": "/siac/articulos/enfermedad-cardiovascular-en-las-americas"
+     },
+     {
+      "titulo": "Acciones preventivas a corto plazo para muerte súbita cardíaca: Un cambio de paradigma",
+      "detalle": "May 6, 2025 · Dr. Humberto Rodriguez Reyes",
+      "texto": "",
+      "pais": "",
+      "imagen": "Acciones-preventivas-a-corto-plazo-para-muerte-subita-cardiaca.webp",
+      "url": "/siac/articulos/msc"
+     },
+     {
+      "titulo": "Bloqueo interauricular avanzado, fibrilación auricular e ictus en insuficiencia cardíaca:",
+      "detalle": "Dic 13, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Journal-Club--Banner-06.webp",
+      "url": "/siac/articulos/bloqueo-interauricular-avanzado-fibrilacion-auricular-e-ictus-en-insuficiencia-cardiaca"
+     },
+     {
+      "titulo": "Actualización en Salud Digital e IA “Highlights; ESC Digital & AI Summit 2026 – Basilea Suiza”",
+      "detalle": "Nov 27, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Salud-digital-e-IA-Flyer-09.webp",
+      "url": "/siac/articulos/actualizacion-en-salud-digital-e-ia-highlights-esc-digital-ai-summit-2026-basilea-suiza"
+     },
+     {
+      "titulo": "SIAC Cardiogeriatría Review 2026",
+      "detalle": "Nov 27, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "SIAC-Review-2026-07-2.webp",
+      "url": "/siac/articulos/siac-cardiogeriatria-review-2026"
+     },
+     {
+      "titulo": "Buscando el cauce adecuado para el torrente de IA",
+      "detalle": "Nov 25, 2026 · Dr. Ricardo Lopez Santi",
+      "texto": "",
+      "pais": "",
+      "imagen": "Regulacion-de-la-IA-scaled.webp",
+      "url": "/siac/articulos/buscando-el-cauce-adecuado-para-el-torrente-de-ia"
+     }
+    ]
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Bioética",
+    "contenido": "<p><a href=\"/siac/articulos?tema=Bio%C3%A9tica%20SIAC\">Ver más</a></p>",
+    "items": [
+     {
+      "titulo": "La exclusión de las mujeres de la investigación clínica cardiovascular: una falla bioética, una injusticia epistemológica y un error científico",
+      "detalle": "Oct 5, 2026 · Dr. Gabriel dEmpaire",
+      "texto": "",
+      "pais": "",
+      "imagen": "Exclusion-de-las-mujeres-en-investigacion-clinica.webp",
+      "url": "/siac/articulos/la-exclusion-de-las-mujeres-de-la-investigacion-clinica-cardiovascular-una-falla-bioetica-una-injusticia-epistemologica-y-un-error-cientifico"
+     },
+     {
+      "titulo": "Ética en la Investigación Clínica Cardiológica, una parte integral de la excelencia científica",
+      "detalle": "Dic 29, 2025 · Dr. Juan Marques",
+      "texto": "",
+      "pais": "",
+      "imagen": "Etica-en-Investigacion-clinica-cardiologica-.webp",
+      "url": "/siac/articulos/etica-en-la-investigacion-clinica-cardiologica-una-parte-integral-de-la-excelencia-cientifica"
+     },
+     {
+      "titulo": "Bioética SIAC: Grupo de trabajo",
+      "detalle": "Dic 28, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Bioetica-SIAC.webp",
+      "url": "/siac/articulos/bioetica-siac-grupo-de-trabajo"
+     },
+     {
+      "titulo": "Bioética y Cardiología. Una nueva realidad",
+      "detalle": "Ago 19, 2025 · Dr. Gabriel dEmpaire",
+      "texto": "",
+      "pais": "",
+      "imagen": "Bioetica-y-cardiologia.webp",
+      "url": "/siac/articulos/bioetica-y-cardiologia-una-nueva-realidad"
+     }
+    ]
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Investigación",
+    "contenido": "<p><a href=\"/siac/articulos?tema=Investigaci%C3%B3n\">Ver más</a></p>",
+    "items": [
+     {
+      "titulo": "PREMIO MAGDA HERAS 2026",
+      "detalle": "Jun 29, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Magda-Heras-2.webp",
+      "url": "/siac/articulos/premio-magda-heras-2026"
+     },
+     {
+      "titulo": "Score de riesgo cardiovascular para América Latina Datos preliminares del SCORE2-LAC",
+      "detalle": "May 4, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Team.webp",
+      "url": "/siac/articulos/score-de-riesgo-cardiovascular-para-america-latina-datos-preliminares-del-score2-lac"
+     },
+     {
+      "titulo": "SCORE-2 SIAC – América Latina y Caribe",
+      "detalle": "Sep 24, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "SCORE.webp",
+      "url": "/siac/articulos/score-2-siac-america-latina-y-caribe"
+     },
+     {
+      "titulo": "Registro Americano de embolia de pulmón RED-EP",
+      "detalle": "Jun 3, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "RED-EP.webp",
+      "url": "/siac/articulos/registro-americano-de-embolia-de-pulmon-red-ep"
+     }
+    ]
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Publicaciones científicas",
+    "contenido": "<p><img src=\"semilla:banner-publicaciones-cientificas.webp\" alt=\"\"></p><p><a href=\"/siac/articulos?tema=Publicaciones%20Cient%C3%ADficas\">Ver más</a></p>",
+    "items": []
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Libros",
+    "contenido": "<p><a href=\"/siac/articulos?tema=Libros\">Ver más</a></p>",
+    "items": [
+     {
+      "titulo": "Tópicos selectos en cardiología pediátrica",
+      "detalle": "Ago 6, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "CIC004-Topicos-de-pediatria-2.webp",
+      "url": "/siac/articulos/topicos-selectos-en-cardiologia-pediatrica"
+     },
+     {
+      "titulo": "Clínicas Interamericanas de Cardiología “Aterosclerosis subclínica”",
+      "detalle": "Oct 2, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "aterosclerosis.webp",
+      "url": "/siac/articulos/clinicas-interamericanas-de-cardiologia-aterosclerosis-subclinica"
+     },
+     {
+      "titulo": "Texto de Cardiología – 3ra edición",
+      "detalle": "Jun 11, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "LibroAzul.webp",
+      "url": "/siac/articulos/texto-de-cardiologia-3ra-edicion"
+     },
+     {
+      "titulo": "Cardiogeriatría: desde la prevención al tratamiento II Clínicas interamericanas de Cardiología",
+      "detalle": "Jun 2, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "CardiogeriatriaLibro.webp",
+      "url": "/siac/articulos/cardiogeriatria"
+     }
+    ]
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Highlights Congresos",
+    "contenido": "<p><a href=\"/siac/articulos?tema=Highlights%20Congresos\">Ver más</a></p>",
+    "items": [
+     {
+      "titulo": "Highlights del Congreso Europeo de Cardiología 2026",
+      "detalle": "Ago 30, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "SIAC-ESC26--Website-jpg.webp",
+      "url": "/siac/articulos/highlights-del-congreso-europeo-de-cardiologia-2026"
+     },
+     {
+      "titulo": "33 Congreso Interamericano de Cardiología",
+      "detalle": "Ago 1, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Congreso-SIAC-Imagen-website.webp",
+      "url": "/siac/articulos/33-congreso-interamericano-de-cardiologia"
+     },
+     {
+      "titulo": "Highlights Congreso ACC 2026",
+      "detalle": "Abr 15, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "ACC-26--Imagen-para-la-nota.webp",
+      "url": "/siac/articulos/highlights-congreso-acc-2026"
+     },
+     {
+      "titulo": "Highlights congreso AHA 2025",
+      "detalle": "Nov 19, 2025 · Dr. Gonzalo Perez",
+      "texto": "",
+      "pais": "",
+      "imagen": "Highlihts-congreso-AHA-2025.webp",
+      "url": "/siac/articulos/highlights-congreso-aha-2025"
+     }
+    ]
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Guías y Consensos",
+    "contenido": "<p><a href=\"/siac/articulos?tema=Gu%C3%ADas%20y%20Consensos\">Ver más</a></p>",
+    "items": [
+     {
+      "titulo": "Guías para el manejo de la enfermedad cardiovascular y la enfermedad renal crónica",
+      "detalle": "Oct 22, 2026 · Dr. Diego Aguirre Villegas",
+      "texto": "",
+      "pais": "",
+      "imagen": "Guia-enfermedad-renal-y-cardiovascular.webp",
+      "url": "/siac/articulos/guias-para-el-manejo-de-la-enfermedad-cardiovascular-y-la-enfermedad-renal-cronica"
+     },
+     {
+      "titulo": "Quinta Definición Universal de Infarto de Miocardio 2026",
+      "detalle": "Oct 5, 2026 · Dr. Roger Tenezaca Rodriguez",
+      "texto": "",
+      "pais": "",
+      "imagen": "Quinta-definicion-Universal-del-Infarto-de-Miocardio.webp",
+      "url": "/siac/articulos/quinta-definicion-universal-de-infarto-de-miocardio-2026"
+     },
+     {
+      "titulo": "Perlas en Cardiología de la Mujer: Algoritmos diagnósticos y terapéuticos para la práctica clínica",
+      "detalle": "Jun 28, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Perlas-en-cardiologia.webp",
+      "url": "/siac/articulos/perlas-en-cardiologia-de-la-mujer-algoritmos-diagnosticos-y-terapeuticos-para-la-practica-clinica"
+     },
+     {
+      "titulo": "Guias americanas y europeas de soporte vital avanzado (SVA)",
+      "detalle": "Ene 1, 2026 · Dr. Humberto Rodriguez Reyes",
+      "texto": "",
+      "pais": "",
+      "imagen": "Guias-PCR-soporte-avanzado.webp",
+      "url": "/siac/articulos/guias-americanas-y-europeas-de-soporte-vital-avanzado-sva"
+     }
+    ]
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Cursos SIAC",
+    "contenido": "<p><a href=\"/siac/articulos?tema=Cursos%20SIAC\">Ver más</a></p>",
+    "items": [
+     {
+      "titulo": "Programa de pasantías SIAC en Cardiometabolismo 2026-2027",
+      "detalle": "Nov 10, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Banner-web-programa-cardiometabolismo-04-scaled.webp",
+      "url": "/siac/articulos/becas-cardiometabolismo"
+     },
+     {
+      "titulo": "Webinars – SIAC CardioAgeing 2026",
+      "detalle": "Feb 16, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Webinar-02-scaled.webp",
+      "url": "/siac/articulos/webinars-siac-cardioageing-2026"
+     },
+     {
+      "titulo": "Unidades de prevención cardiometabólica UPCM",
+      "detalle": "Ago 12, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Banner_SIACUPCM-1-1024x373-1.webp",
+      "url": "/siac/articulos/unidades-de-prevencion-cardiometabolica-upcm"
+     },
+     {
+      "titulo": "V DE JORNADA ACTUALIZACIÓN DE PREVENCIÓN CARDIOVASCULAR INFANTIL",
+      "detalle": "Oct 21, 2024 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "flyers-V-Simposio-prevencion-cardio-infantil-nuevos-horarios-1-pdf.webp",
+      "url": "/siac/articulos/simposiokids"
+     }
+    ]
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Campañas SIAC",
+    "contenido": "<p><a href=\"/siac/articulos?tema=Advocacy\">Ver más</a></p>",
+    "items": [
+     {
+      "titulo": "Campaña Corazón de Mamá 2025",
+      "detalle": "Ago 13, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Mama25.webp",
+      "url": "/siac/articulos/campana-corazon-de-mama-2025"
+     },
+     {
+      "titulo": "Campaña Go Red for Women 2025 SIAC-AHA-IAHF",
+      "detalle": "Feb 13, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "goRed.webp",
+      "url": "/siac/articulos/redforwomen2025"
+     },
+     {
+      "titulo": "La SIAC te invita a sumarse a la campaña por el Día Mundial del Corazón",
+      "detalle": "Oct 13, 2024 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Corazon2024.webp",
+      "url": "/siac/articulos/diadelcorazon2024"
+     },
+     {
+      "titulo": "Campaña Go Red for Women 2024 SIAC-AHA-IAHF",
+      "detalle": "Ago 13, 2024 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "red24.webp",
+      "url": "/siac/articulos/goredforwomen2024"
+     }
+    ]
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Webinar",
+    "contenido": "<p><a href=\"/siac/articulos?tema=Webinar\">Ver más</a></p>",
+    "items": [
+     {
+      "titulo": "Bloqueo interauricular avanzado, fibrilación auricular e ictus en insuficiencia cardíaca:",
+      "detalle": "Dic 13, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Journal-Club--Banner-06.webp",
+      "url": "/siac/articulos/bloqueo-interauricular-avanzado-fibrilacion-auricular-e-ictus-en-insuficiencia-cardiaca"
+     },
+     {
+      "titulo": "Actualización en Salud Digital e IA “Highlights; ESC Digital & AI Summit 2026 – Basilea Suiza”",
+      "detalle": "Nov 27, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Salud-digital-e-IA-Flyer-09.webp",
+      "url": "/siac/articulos/actualizacion-en-salud-digital-e-ia-highlights-esc-digital-ai-summit-2026-basilea-suiza"
+     },
+     {
+      "titulo": "SIAC Cardiogeriatría Review 2026",
+      "detalle": "Nov 27, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "SIAC-Review-2026-07-2.webp",
+      "url": "/siac/articulos/siac-cardiogeriatria-review-2026"
+     },
+     {
+      "titulo": "Terapia Hipolipemiante Personalizada en Prevención Primaria",
+      "detalle": "Nov 11, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Terapia-hipolipemiante-en-PP--banner-scaled.webp",
+      "url": "/siac/articulos/terapia-hipolipemiante-personalizada-en-prevencion-primaria"
+     }
+    ]
+   },
+   {
+    "tipo": "videos",
+    "titulo": "Podcast",
+    "contenido": "<p><a href=\"/siac/academia-siac\">Ver más</a></p>",
+    "items": [
+     {
+      "titulo": "Episodio VII - Enfermedad Renal y Salud Cardiovascular",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": "https://open.spotify.com/episode/14lNMPiL9GiKAqim7TFw3o"
+     },
+     {
+      "titulo": "Episodio VI - Día Mundial de la Hipertensión Arterial",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": "https://open.spotify.com/episode/1bdALi60fHyJ6WAeFnhx3J"
+     },
+     {
+      "titulo": "Episodio V - Día Mundial contra el Cáncer",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": "https://open.spotify.com/episode/2LzaFJ68b6MaAutzS088FH"
+     }
+    ]
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "advocacy",
+  "titulo": "Advocacy",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<p>Mejorar la salud cardiovascular de la comunidad es uno de los objetivos de toda sociedad científica. Desde SIAC llevamos adelante actividades en conjunto con otras sociedades científicas y legisladores, poniendo el foco en distintas problemáticas de salud que afectan la salud cardiovascular de la comunidad de las Américas.</p>",
+    "items": []
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Summit de Salud SIAC",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Día Mundial Del Corazón 2026: No pierdas un latido",
+      "detalle": "Sep 27, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "WHD-imagen-para-la-nota-en-Advocacy-y-Campanas.webp",
+      "url": "/siac/articulos/corazonsiac"
+     },
+     {
+      "titulo": "Una voz latinoamericana en la agenda cardiovascular global",
+      "detalle": "Ago 19, 2026 · Dr. Ricardo Lopez Santi",
+      "texto": "",
+      "pais": "",
+      "imagen": "Summit-Acute-Chest-Pain--Header.webp",
+      "url": "/siac/articulos/una-voz-latinoamericana-en-la-agenda-cardiovascular-global"
+     },
+     {
+      "titulo": "Campaña Corazón de Mamá 2026",
+      "detalle": "Ago 5, 2026 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Imagen-para-nota-corazon-de-mama-scaled.webp",
+      "url": "/siac/articulos/corazondemama2026"
+     },
+     {
+      "titulo": "La SIAC en la Asamblea de la Organización Panamericana de Salud (OPS)",
+      "detalle": "Oct 2, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "SIAC-en-OPS-Imagen-para-la-nota.webp",
+      "url": "/siac/articulos/la-siac-en-la-asamblea-de-la-organizacion-panamericana-de-salud-ops"
+     },
+     {
+      "titulo": "Día Mundial Del Corazón 2025: Mueve Tu Corazón",
+      "detalle": "Sep 24, 2025 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "BANNER-CAMPANA_Mesa-de-trabajo-1-scaled.webp",
+      "url": "/siac/articulos/muevetucorazon"
+     },
+     {
+      "titulo": "Declaración de México",
+      "detalle": "Jun 9, 2025 · Dr. Ricardo Lopez Santi",
+      "texto": "",
+      "pais": "",
+      "imagen": "Declaracion-de-Mexico.webp",
+      "url": "/siac/articulos/declaracion-de-mexico"
+     },
+     {
+      "titulo": "Informe Summit de Salud SIAC 2024",
+      "detalle": "Dic 4, 2024 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "summit4.webp",
+      "url": "/siac/articulos/informesummitsalud"
+     },
+     {
+      "titulo": "2º Summit de salud 2021",
+      "detalle": "Ago 1, 2021 · SIAC",
+      "texto": "",
+      "pais": "",
+      "imagen": "Informe-SUMMIT-Salud-CV-2021.webp",
+      "url": "/siac/articulos/2o-summit-de-salud-2021"
+     },
+     {
+      "titulo": "Hipercolesterolemia Familiar: ¿Aún la seguimos subestimando?",
+      "detalle": "Dic 20, 2020 · Dr. Pablo Corral",
+      "texto": "",
+      "pais": "",
+      "imagen": "corazon.webp",
+      "url": "/siac/articulos/hipercolesterolemia-familiar-aun-la-seguimos-subestimando"
+     },
+     {
+      "titulo": "Declaración de Rosario",
+      "detalle": "Ago 2, 2019 · Dr. Ricardo Lopez Santi",
+      "texto": "",
+      "pais": "",
+      "imagen": "Declaracion-de-Rosario-banner.webp",
+      "url": "/siac/articulos/declaracionrosario"
+     },
+     {
+      "titulo": "Summit de salud del MERCOSUR",
+      "detalle": "May 20, 2019 · Dr. Ricardo Lopez Santi",
+      "texto": "",
+      "pais": "",
+      "imagen": "SUMMIT-MERCOSUR.webp",
+      "url": "/siac/articulos/summit-de-salud-del-mercosur"
+     }
+    ]
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "Declaración de Costa Rica",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Declaración de Costa Rica sobre el abordaje multidisciplinar del paro cardiaco súbito y la muerte súbita cardíaca",
+      "detalle": "Jul 20, 2025 · Dra. Vivien Araya",
+      "texto": "",
+      "pais": "",
+      "imagen": "Declaracion-de-Costa-Rica-Banner.webp",
+      "url": "/siac/articulos/declaracion-de-costa-rica-sobre-el-abordaje-multidisciplinar-del-paro-cardiaco-subito-y-la-muerte-subita-cardiaca"
+     }
+    ]
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "rincon-del-presidente",
+  "titulo": "Rincón del presidente",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<p>Bienvenidos al <em>Rincón del Presidente</em>, un espacio dedicado a compartir las reflexiones, perspectivas y aprendizajes que surgen durante la gestión de la SIAC.</p><p>Aquí, cada Presidente abre una ventana al quehacer institucional, ofreciendo mensajes que buscan fortalecer el diálogo con nuestros miembros, destacar los avances alcanzados y proyectar los desafíos que guían nuestro compromiso con la excelencia científica y el cuidado cardiovascular.</p>\n",
+    "items": []
+   },
+   {
+    "tipo": "tarjetas",
+    "titulo": "",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Buscando el cauce adecuado para el torrente de IA",
+      "detalle": "Nov 25, 2026 · Dr. Ricardo Lopez Santi",
+      "texto": "",
+      "pais": "",
+      "imagen": "Regulacion-de-la-IA-scaled.webp",
+      "url": "/siac/articulos/buscando-el-cauce-adecuado-para-el-torrente-de-ia"
+     },
+     {
+      "titulo": "El paciente como parte de la solución",
+      "detalle": "Sep 29, 2026 · Dr. Ricardo Lopez Santi",
+      "texto": "",
+      "pais": "",
+      "imagen": "corazon.webp",
+      "url": "/siac/articulos/el-paciente-como-parte-de-la-solucion"
+     },
+     {
+      "titulo": "La salud de América Latina en la Torre de Babel",
+      "detalle": "Jul 1, 2026 · Dr. Ricardo Lopez Santi",
+      "texto": "",
+      "pais": "",
+      "imagen": "La-salud-de-Am-Latina-en-la-torre-de-babel.webp",
+      "url": "/siac/articulos/la-salud-de-america-latina-en-la-torre-de-babel"
+     },
+     {
+      "titulo": "Estructura SIAC – 2025-2026",
+      "detalle": "Dic 10, 2025 · Dra. Ana G. Munera-Echeverri",
+      "texto": "",
+      "pais": "",
+      "imagen": "Estructura-SIAC.webp",
+      "url": "/siac/articulos/estructura-siac-2025-2026"
+     },
+     {
+      "titulo": "El Tiempo",
+      "detalle": "Ago 16, 2024 · Dr. Adrian Baranchuk",
+      "texto": "",
+      "pais": "",
+      "imagen": "Tiempo.webp",
+      "url": "/siac/articulos/eltiempo"
+     },
+     {
+      "titulo": "El acto Médico como acto Político",
+      "detalle": "Mar 24, 2024 · Dr. Adrian Baranchuk",
+      "texto": "",
+      "pais": "",
+      "imagen": "primer-plano-estetoscopio-carta-cardiograma_23-2147941823.webp",
+      "url": "/siac/articulos/actomedico"
+     },
+     {
+      "titulo": "Dolores de Crecimiento",
+      "detalle": "Ago 20, 2023 · Dr. Adrian Baranchuk",
+      "texto": "",
+      "pais": "",
+      "imagen": "Dolores-de-Crecimiento-.webp",
+      "url": "/siac/articulos/dolores-de-crecimiento"
+     }
+    ]
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "congresos-siac",
+  "titulo": "Congresos SIAC",
+  "resumen": "",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<p><img src=\"semilla:portadas-congreso-2027_Facebook-jpg-1024x390.webp\" alt=\"\"></p><p><img src=\"semilla:banner-web-08-08-1024x379.webp\" alt=\"\"></p><p><img src=\"semilla:Banner-para-pagina-web-1024x443.webp\" alt=\"\"></p><p><img src=\"semilla:VII-Congreso-1024x601.webp\" alt=\"\"></p><p><img src=\"semilla:Congreso-Enfermedad-CV-en-la-mujer--MujerSIAC-1024x313.webp\" alt=\"\"></p>",
+    "items": []
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "siac-tv",
+  "titulo": "SIAC TV",
+  "resumen": "Conversaciones que laten al ritmo de la cardiología",
+  "bloques": [
+   {
+    "tipo": "texto",
+    "titulo": "",
+    "contenido": "<p><img src=\"semilla:SIAC_TV_portada_web_A_grafica-scaled.webp\" alt=\"\"></p><p>La cardiología avanza a una velocidad sin precedentes. En pocos años vimos cómo cambió el tratamiento de la insuficiencia cardíaca, el manejo de los lípidos, el abordaje de la obesidad como factor de riesgo cardiovascular y la forma de diagnosticar con imágenes cada vez más precisas y con el apoyo creciente de la inteligencia artificial.</p><p>Ante tanta información, el reto ya no es sólo acceder a la evidencia. También hay que interpretarla, ponerla en contexto y entender cómo llevarla a la práctica clínica.</p><p>Así es como nace <strong>SIAC TV</strong>, un ciclo de entrevistas a cardiólogos líderes de opinión. Su propósito es acercar a nuestra comunidad las voces de quienes están definiendo el presente y el futuro de la especialidad.</p><p>En cada episodio conversaremos con referentes internacionales sobre los temas que hoy marcan la agenda cardiovascular:</p><ul><li><strong>Temas actuales de cardiología:</strong> los debates abiertos, las controversias y las preguntas que aún no tienen una respuesta definitiva.</li><li><strong>Hitos científicos:</strong> los estudios y descubrimientos que cambiaron paradigmas, contados por quienes fueron parte o los analizaron de cerca.</li><li><strong>Innovaciones diagnósticas y terapéuticas:</strong> desde las nuevas tecnologías de imagen hasta las terapias emergentes, los dispositivos y los procedimientos intervencionistas.</li><li><strong>Prevención cardiovascular:</strong> la herramienta más poderosa que tenemos para reducir la carga de la enfermedad cardiovascular en nuestras poblaciones.</li></ul><p><strong>SIAC TV</strong> no busca repetir lo que ya está publicado. Busca ofrecer algo que las publicaciones científicas no siempre transmiten: la mirada personal del experto, el razonamiento detrás de cada decisión, la experiencia acumulada y la visión crítica sobre hacia dónde va la cardiología. Lo haremos en un formato ágil y cercano, pensado tanto para el especialista como para el médico en formación y para todo profesional de la salud comprometido con el cuidado cardiovascular.</p><p>Creemos que la buena ciencia necesita buena comunicación. Una conversación bien conducida puede inspirar, despertar preguntas y, en definitiva, mejorar la atención de nuestros pacientes.</p><p>Bienvenidos a <strong>SIAC TV</strong>. Los invitamos a ser parte de este ciclo, a compartir los episodios y a sumar sus preguntas y sugerencias de temas e invitados.</p>\n",
+    "items": []
+   },
+   {
+    "tipo": "videos",
+    "titulo": "Episodios",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Infarto de miocardio en América Latina: Cuál es su realidad hoy? Dr. Gonzalo Pérez (Argentina) y Dra. Gabriela Borrayo (México)",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": "https://www.youtube.com/watch?v=drNnpNe0LVM"
+     },
+     {
+      "titulo": "Inflamación: La inflamación y su rol en la enfermedad cardiovascular. Dr. Pablo Spada (Argentina) y Dr. Peter Libby (Estados Unidos)",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": "https://www.youtube.com/watch?v=ZF6XQQdj9-g"
+     },
+     {
+      "titulo": "Obesidad: la enfermedad cardiometabólica más prevalente. Dr. Ezequiel Forte (Argentina) y Dr. José Ramón González Juanatay (España)",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": "https://www.youtube.com/watch?v=z3jJhouGJEU"
+     },
+     {
+      "titulo": "Bienvenida: Dr. Ricardo López Santi",
+      "detalle": "",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": "https://www.youtube.com/watch?v=pON_wuDipQI"
+     }
+    ]
+   }
+  ],
+  "seccion": "menu"
+ },
+ {
+  "slug": "consejo-cardiologia-clinica",
+  "titulo": "Consejo Cardiología Clínica",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-cardiologia-clinica-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Edith Ruiz Gastelum",
+      "detalle": "Directora",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p>A) Publicación de revisiones críticas a Position Papers /Guías (recientes o actualizadas)de importancia particular para la región.</p><p>B) Publicación de comentarios críticos a un manuscrito recién publicado en revistas de prestigio y de interés clínico.</p><p>C) Ensayos que hicieron historia (autores invitados, latinoamericanos no residentes en la región y de reconocido prestigio profesional).</p><p>D) Proponer la publicación de “Statements”.</p><p>E) Asistir y asesorar al comité científico/organizador de los Congresos avalados por la SIAC.</p>",
+    "items": []
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Cardiología Clínica",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-cardiologia-intervencionista",
+  "titulo": "Consejo Cardiología Intervencionista",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-cardiologia-intervencionista-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Ignacio Vaca",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "Bolivia",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>Congregar a las Sociedades de Cardiología de las Américas para promover el progreso de la especialidad, la colaboración interdisciplinaria e intersectorial para el cuidado de la salud cardiovascular de la comunidad.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>Ser referente de las sociedades cardiovasculares de los países de las Américas en investigación, educación y prevención cardiovascular.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p>-Participar en el congreso anual SIAC, generando sus propias mesas dentro del programa científico (1-2-3 mesas en función de la decisión del comité científico).</p><p>-Presentar 1 publicación en una revista indexada en representación del consejo (case report, artículo original, revisión, editorial, etc).</p><p>-Presentar 1 publicación en la Revista de SIAC (RIAC) en representación del consejo.</p><p>-Publicar 4 a 6 editoriales para la página web de SIAC (revisión de artículos, casos clínicos, videos, etc) en coordinación con SIAC comunicaciones y editor de web site.</p><p>-Organizar y desarrollar al menos 1 actividad científica virtual o presencial por año.<br />b) Crear comisiones de trabajo para el cumplimiento de las finalidades del Consejo.<br />c) Convocar al Consejo en Pleno por lo menos una vez al año. Está facultado para llamar a reuniones extraordinarias cada vez que lo considere conveniente.<br />d) Confeccionar la lista de candidatos a Miembros Titulares a fin de ser incorporados al Consejo.<br />e) Proponer al Consejo en Pleno la incorporación de Miembros Adherentes.<br />f) Mantener actualizado el listado de Miembros Consejeros.<br />g) Hacer conocer este Reglamento a los miembros del Consejo.<br />h) Hacer un reporte semestral de sus actividades al Comité Ejecutivo de la SIAC</p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Alfaro Marchena",
+      "detalle": "",
+      "texto": "",
+      "pais": "Panamá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Pablo Lamelas",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Victor Aldana",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Jorge Chavarria",
+      "detalle": "",
+      "texto": "",
+      "pais": "Costa Rica",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Julio Farjat Pasos",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Carlos Eduardo Garcia Martinez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Guatemala",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Evandro Martin Filho",
+      "detalle": "",
+      "texto": "",
+      "pais": "Brazil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Natalia Pinilla",
+      "detalle": "",
+      "texto": "",
+      "pais": "Canadá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Pedro Villablanca",
+      "detalle": "",
+      "texto": "",
+      "pais": "USA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Jose Luis Winter",
+      "detalle": "",
+      "texto": "",
+      "pais": "Chile",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Sebastian Peralta",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Carlos Andrés Olivares Asencio",
+      "detalle": "",
+      "texto": "",
+      "pais": "Chile",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "CarlosFava",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Marco Rodas Díaz",
+      "detalle": "",
+      "texto": "",
+      "pais": "Guatemala",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Oscar Luis Paredes Gonzales",
+      "detalle": "",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Cardiología Intervencionista",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-cardiologia-tropical",
+  "titulo": "Consejo Cardiología Tropical",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-cardiologia-tropical-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Yolimar Meza Méndez",
+      "detalle": "Directora",
+      "texto": "",
+      "pais": "U.S.A.",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>Promocionar y fomentar el conocimiento del impacto cardiovascular de las enfermedades tropicales en la región de las Américas y a nivel global, a través de estrategias poblacionales e individuales, basadas en modelos de gestión eficientes, equitativos, universales y con elevados estándares de calidad, sustentados en programas de educación, con alto grado de profesionalismo y responsabilidad social.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>Ser reconocidos a nivel mundial, como un grupo de referencia en enfermedades tropicales con impacto cardiovascular incluyendo la promoción de la atención, docencia e investigación en estas enfermedades infecciosas tropicales que afectan la Salud Cardiovascular.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "1. La creación de un grupo de trabajo sobre las Enfermedades Tropicales que tienen impacto cardiovascular.2. Colocar a disponibilidad de las sociedades científicas a este grupo de expertos para poder realizar consultas.3. Fomentar el desarrollo de estudios científicos relacionados con el tema.4. Fomentar las publicaciones relacionadas con las Enfermedades Tropicales.Fomentar el intercambio científico nacional e internacional a través de eventos en el Congreso de la Sociedad Interamericana de Cardiología, así como eventos Inter Sociedades a nivel internacional <strong>PLAN DE TRABAJO</strong>REUNION ANUAL: Se llevará a cabo durante el Congreso de la Sociedad Interamericana de Cardiología del año correspondiente.REUNIONES PERIÓDICAS: Se realizarán dos reuniones al año, de manera presencial y/o a través de medios electrónicos con el fin de analizar:Plan de trabajo anual que incluye eventos científicos, estudios y publicaciones.Incorporación de nuevos miembros.INFORME ANUAL: El Coordinador del Consejo se encargará de realizar un informe anual de actividades el cual deberá:Presentar ante la reunión anual.Enviar a la Junta de la Sociedad Interamericana de Cardiología.",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Vicente Finizola.",
+      "detalle": "",
+      "texto": "",
+      "pais": "Trinidd Tobago – Venezuela",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Miguel Alvarez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Panama",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "José Medina Inojosa",
+      "detalle": "",
+      "texto": "",
+      "pais": "USA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Tulio Nuñez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Venezuela-España",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Cardiología Tropical",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-cardiomiopatias",
+  "titulo": "Consejo Cardiomiopatías",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-cardiomiopatias-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Emmanuel Scatularo",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Cardiomiopatías y Enfermedades del Pericardio",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-cardiopatias-congenitas-y-pediatria",
+  "titulo": "Consejo Cardiopatías congénitas y pediatría",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-pediatria-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Angela Sardella",
+      "detalle": "Coordinadora",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Olga Maza Cane",
+      "detalle": "Secretario",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>Impulsar la educación continua y la investigación científica en promoción, prevención, diagnóstico y tratamiento de las cardiopatías adquiridas en pediatría y de las congénitas en niños y adultos.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>Consolidarse como referente en América en prevención, conocimiento e investigación en cardiología pediátrica.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<h3><strong><em>1.   </em></strong>Guías Latinoamericanas</h3><ul><li><p><strong><em>Hipertensión Arterial Pulmonar en Pediatría</em></strong>: en elaboración con especialistas de todo el continente; finalización y publicación en la Revista Española de Cardiología prevista para 2026.</p></li><li><p><strong><em>Cardio-Oncología Pediátrica</em></strong>: recomendaciones en preparación (2025-2026).</p></li><li><p><strong><em>Falla Cardíaca Pediátrica</em></strong>: en preparación (2026).</p></li></ul><h3><strong><em>2.   </em></strong>Prevención Cardiovascular</h3><ul><li><p><strong><em>VI Congreso Interamericano de Prevención Cardiovascular</em></strong> (Mendoza, octubre 2025): participación con dos mesas, una compartida sobre obesidad infantil y otra propia titulada Prevención Cardiovascular desde el Feto hasta el Adulto.</p><ul><li><p><strong><em>VI Simposio de Prevención Cardiovascular en la Infancia</em></strong> (noviembre 2025): evento 100% online, gratuito, con expositores iberoamericanos. Se incluyeron Talleres Virtuales:</p><ul><li><p>Edad Vascular: herramienta para la detección temprana de aterosclerosis en niños y adolescentes.</p></li><li><p>Ecocardiografía en Obesidad Infantil: clave para identificar daño cardiovascular precoz.</p></li></ul></li></ul></li></ul><h3><strong><em>3.   </em></strong>Hipertensión Arterial Pulmonar</h3><p><strong><em>Webinar sobre Hipertensión Arterial Pulmonar</em></strong> en pediatría y cardiopatías congénitas, previsto para 13/06/2026, evento 100% online, gratuito, con expositores iberoamericanos e internacionales.</p><h3><strong><em>4.   </em></strong>Falla Cardíaca</h3><p><strong><em>Webinar sobre Falla Cardíaca </em></strong>en pediatría y cardiopatías congénitas, previsto para 16/05/2026, evento 100% online, gratuito, con expositores iberoamericanos e internacionales.</p><h3><strong>5. </strong>Cardiopatías Congénitas del Adulto:</h3><ul><li><p><strong><em>Publicación de los resultados</em></strong> del proyecto Interamericano de desarrollo de unidades de Cardiopatías Congénitas del Adulto <strong>“Los caminos del ROCK”</strong> Recognize – Organize – Centralize – Knowledge. Resultados analizados de las presentaciones realizadas en durante el 2024-2025</p></li><li><p><strong><em>Editoriales para el web site</em></strong> del Grupo de Estudios en Cardiopatía Congénita del Adulto, siendo los primeros ya definidos:</p><ol><li><p>Embarazo y Cardiopatía Congénita</p></li><li><p>Arritmias y Cardiopatía Congénita del Adulto</p></li></ol></li></ul><ul><li><p>Actividad Física y Cardiopatía Congénita en el adulto</p></li></ul><ol><li><p>Muerte cardiaca súbita y cardiopatía Congénita del Adulto</p></li></ol><ul><li><p><strong><em>Organización del Primer Simposio de Cardiopatía Congénita del Adulto de la SIAC,</em></strong><em> e</em>n data a definir, probablemente octubre, con la participación de todos los países miembros de SIAC</p></li></ul><h3>6. Cirugía Cardiovascular pediátrica y cardiopatías congénitas del adulto</h3><p><strong><em>Ciclo de</em></strong><em> <strong>webinars internacionales</strong></em><strong> durante el período 2026–2027</strong>, con la participación de <strong>disertantes expertos de centros de referencia internacional</strong>. El objetivo es abordar, desde una perspectiva multidisciplinaria, los principales desafíos en el diagnóstico y tratamiento quirúrgico de las cardiopatías congénitas valvulares y anomalías coronarias.</p><ul><li><p>Orientados a <strong>cardiólogos pediátricos, cirujanos cardiovasculares, intensivistas y especialistas en cardiopatías congénitas del adulto</strong>, promoviendo el intercambio de experiencias, la discusión de casos clínicos y la actualización en estrategias quirúrgicas y de manejo interdisciplinario.</p></li></ul><h3><strong>7. </strong>Cardio Oncología Pediátrica:</h3><ul><li><p><strong><em>Proyecto Troponinas:</em></strong> elaboración de recomendaciones regionales para el uso de biomarcadores cardíacos en la detección precoz de cardiotoxicidad en niños y adolescentes en tratamiento oncológico.</p></li><li><p><strong><em>Revisión y Recomendaciones en Cardiotoxicidad Pediátrica</em></strong><strong>:</strong> síntesis de la evidencia y desarrollo de recomendaciones adaptadas a la población pediátrica latinoamericana para el diagnóstico, prevención y manejo de la cardiotoxicidad.</p></li></ul><h3>8. Congreso Interamericano SIAC 2026 (Panamá):</h3><p>Dado el número limitado de cardiólogos pediatras, pensamos en incorporar un temario que también convoque a pediatras y otras especialidades pediátricas. Para ello, contactamos al referente de la Sociedad Panameña de Pediatría y de Cardiología Pediátrica para además evaluar la posibilidad de una beca para que los pediatras asistan a temas específicos.</p><ol><li><p><strong><u>Participación con cuatro sesiones: </u></strong></p></li></ol><ul><li><p>Falla Cardíaca: del Recién Nacido al Adolescente;</p></li><li><p>Hipertensión Pulmonar del Recién Nacido al Adulto Desafíos y Avances;</p></li><li><p>Cardiopatías congénitas del adulto – Retos y avances en el siglo XXI;</p></li><li><p>Cardio-Oncología Pediátrica: prevención, transición y desafíos actuales en Latinoamérica.</p></li></ul><ol><li><p><strong><u>Se ha solicitado además la programación de 2 conferencias en los espacios HUB de innovación </u></strong>con la intención de atraer a neonatólogos, pediatras y hebiatras locales:</p><ul><li><p>AVaTAR: la nueva alternativa para reemplazo valvular aórtico en pacientes adultos y pediátricos. Dr. Ignacio Lugones (Argentina)</p></li><li><p>Obesidad pediátrica en las Américas: epidemiología, brechas y estrategias de manejo. Dra. Cristina Fernández (USA)</p></li><li><p>Presentación de las Guias Latinoamericanas de Hipertensión Arterial Pulmonar en Pediatría</p></li></ul></li><li><p><strong><u>Se propone la realización de un taller teórico practico</u></strong>, organizado en conjunto con cardiólogos de adultos de SIAC: Evaluación Vascular Integral en Niños, Adolescentes y Adultos Jóvenes con Riesgo Cardiovascular Elevado. Se realizarán gestiones para convocar a la industria</p></li><li><p><strong><u>Presentación y lanzamiento de: </u></strong></p></li><li><p>Primer volumen de las Clínicas Interamericanas de Cardiología Pediátrica: Tópicos Selectos en Cardiología Pediátrica (publicación en papel)</p></li><li><p>Resultados de Encuestas:</p><ol><li><p>Encuesta regional sobre el Manejo farmacológico de la insuficiencia cardíaca pediátrica en Latinoamérica: resultados preliminares</p></li><li><p>Encuesta regional en cardio oncología pediátrica</p></li></ol></li></ol>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Delegados",
+    "contenido": "<ol><li>    Dr. Paulo Valderama (Chile)</li><li>    Dra. Isabela de Carlos Back (Brasil)</li><li>    Dr. Andrés González (Mexico)</li><li>    Dr. Angelo Valencia (Colombia)</li><li>    Dra. Nancy Garay (Paraguay)</li><li>    Dra. Dora Haag (Argentina)  </li><li>    Luisa García Cuenllas Álvarez (España) l</li><li>    Dr. Ricardo Pignatelli (EEUU)</li></ol><p><strong>Representantes Internacionales</strong></p><p>España: Dra. Romina Carugati</p><p>Portugal: Dra. Paula Martins</p><p>Canadá: Dra. Barbara Cifra  </p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Reglamento interno",
+    "contenido": "<p><a href=\"https://drive.google.com/file/d/1Pi5LFQrungpcwYgBcUWih9R0pNssGRnF/view?usp=sharing\">Descargar</a></p>",
+    "items": []
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Cardiopatías Congénitas y Pediatría",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-mujer-siac",
+  "titulo": "Consejo Mujer SIAC",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-mujer-siac-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Claudine Coronel",
+      "detalle": "Directora",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>Agrupar a las sociedades de Cardiología de todos los países de América para el progreso de la cardiología, promover la investigación, la docencia y la asociación de médicos, cirujanos e investigadores especializados en la salud cardiovascular óptima de la mujer en la población de las Americas mediante la educación y el desarrollo profesional.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>Ser reconocido como una referencia en el incentivo y realización de actividades científicas y educativas relacionadas a la prevención, diagnóstico y tratamiento de la enfermedad CV en la mujer.</p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Laura García",
+      "detalle": "",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Adriana Cecilia Puente Barragan",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico ANCAM",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Josefina Feijoo",
+      "detalle": "",
+      "texto": "",
+      "pais": "Venezuela",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Ana María Barreda Pérez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Cuba",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Yamilah Bouzid",
+      "detalle": "",
+      "texto": "",
+      "pais": "Costa Rica",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Mónica Giambruno",
+      "detalle": "",
+      "texto": "",
+      "pais": "Uruguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Claudia Rosales",
+      "detalle": "",
+      "texto": "",
+      "pais": "Puerto Rico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Ana Sanchez",
+      "detalle": "",
+      "texto": "",
+      "pais": "República Dominicana",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Patricia Delgado",
+      "detalle": "",
+      "texto": "",
+      "pais": "Ecuador",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Marildes De Castro",
+      "detalle": "",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "María Virginia Araya Alvarez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Chile",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Iris Rodriguez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Guatemala",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Queyla Cordero",
+      "detalle": "",
+      "texto": "",
+      "pais": "Nicaragua",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Diana Fernández",
+      "detalle": "",
+      "texto": "",
+      "pais": "Bolivia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Bibiana Rubilar",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina SAC",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "María Alejandra Ibañez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra Patricia Lemus",
+      "detalle": "",
+      "texto": "",
+      "pais": "El Salvador",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Maritza Rodriguez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Perú",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Silvia Lopresti",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina FAC",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Emma Malpica",
+      "detalle": "",
+      "texto": "",
+      "pais": "México Soc. Mex Cardiol",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Lizeyca Seixas",
+      "detalle": "",
+      "texto": "",
+      "pais": "Panamá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Sonia Solorzano",
+      "detalle": "",
+      "texto": "",
+      "pais": "Honduras",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Reglamento interno",
+    "contenido": "<p><a href=\"https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy9lZDQyZjNhMDc3YTFmYWI0L0VjMDZvdDBIc2RGRm0xZ2NpYms0cGhJQjhhdm5wRFcybDFjUkhDSnZ4aHNCOHc%5FZT1mVmVhajgmd2RMT1I9YzdGRDU3N0UzLTJBRjItQTY0MS04OURGLTEyRUI1RTUwRTMyQQ&amp;cid=ED42F3A077A1FAB4&amp;id=ED42F3A077A1FAB4%21sdda23acdb10745d19b581c89b938a612&amp;parId=ED42F3A077A1FAB4%21s45b4c3e70d554a8f8b3fc42c4208870a&amp;o=OneUp\">Descargar</a></p>",
+    "items": []
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo SIAC Mujer",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-cardio-oncologia",
+  "titulo": "Consejo Cadio – Oncología",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-cardiooncologia-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Gina González",
+      "detalle": "Directora",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>El Consejo de Cardio-Oncología de la SIAC tiene como visión ser el organismo líder en el desarrollo de esta sub-especialidad cardiológica, promoviendo y coordinando acciones de prevención, tratamiento, docencia e investigación, de las enfermedades cardiovasculares producto del tratamiento oncológico.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "Fomentar y difundir el conocimiento de las enfermedades cardiovasculares como consecuencia de la terapia antineoplasíca en las Américas, e impulsar las unidades de Cardio-Oncología, que son las encargadas de identificar a los pacientes de alto riesgo de cardiotoxicidad, diagnosticar tempranamente el daño miocárdico, monitorear durante el post-tratamiento antineoplásico y mejorar su pronóstico cardiovascular; todo ello con el objetivo de asegurar un tratamiento oncológico más seguro en el paciente con cáncer.",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<ul><li>Primer Diplomado de CardioOncología de la SIAC realizado de Enero a Junio 2024.</li><li>Primer Congreso de Cardio-Oncología  de la Sociedad InterAmericana de Cardiologia – Perú – realizado en Abril 2023.</li><li>Libro de Cardio-Oncología a través de casos clínicos, publicado en abril del 2023  Con el auspicio de la Sociedad InterAmericana de Cardiología.</li><li>Participar con tres de meses de Cardio-Oncología  en el Congreso Mexicano de Cardiología  – Acapulco marzo 2024.</li><li>Participar en el 31 Congreso InterAmericano de Cardiología en Junio del 2024 en la ciudad de México.</li><li>Realizar el 2° Congreso de Cardio-Oncología de la SIAC en Marzo 2025 Cartagena de Indias – Colombia.</li><li>Realizar el Segundo Diplomado de Cardio-Oncoloogía de la SIAC de octubre a  abril 2025.                                                                                              </li><li>Participar a través de Simposios en los Congresos de Cardiología que se desarrollen en las Américas: en el 25 Congreso Ecuatoriano de Cardiologia en octubre 2023.  En el Congreso de Prevención Cardiovascular de la SIAC octubre 2024.</li></ul>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Leonor A. Ayala Bustamante",
+      "detalle": "",
+      "texto": "",
+      "pais": "Peru",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Silvia Makhoul",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Pamela Rojo",
+      "detalle": "",
+      "texto": "",
+      "pais": "Chile",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Joffre Lara Teran",
+      "detalle": "",
+      "texto": "",
+      "pais": "Ecuador",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Diego Romero Cawen",
+      "detalle": "",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Hector Villarraga",
+      "detalle": "",
+      "texto": "",
+      "pais": "Usa",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Johanna Contreras",
+      "detalle": "",
+      "texto": "",
+      "pais": "Usa",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Monica Jaramillo",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Manuel Bazan",
+      "detalle": "",
+      "texto": "",
+      "pais": "Cuba",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Marlon Aguirre",
+      "detalle": "",
+      "texto": "",
+      "pais": "Ecuador",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Liliana Cardenas",
+      "detalle": "",
+      "texto": "",
+      "pais": "Ecuador",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Patricia Nuriulu",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Milton Guevara",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Eduarco Chuquiure",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Andres Ulate",
+      "detalle": "",
+      "texto": "",
+      "pais": "Costa Rica",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Sthepanie Mundnich",
+      "detalle": "",
+      "texto": "",
+      "pais": "Chile",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Rossana Aguasanta",
+      "detalle": "",
+      "texto": "",
+      "pais": "Republica Dominicana",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Lourdes Figueiras",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Ivan Saavedra",
+      "detalle": "",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr, Mauricio Garcia Cardenas",
+      "detalle": "",
+      "texto": "",
+      "pais": "Peru",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Bruno Ramos Nascimiento",
+      "detalle": "",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Cardio-oncología",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-cirugia-cardiovascular",
+  "titulo": "Consejo Cirugía Cadiovascular",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-cirugia-cardio-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Marcelo Nahin",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p><strong>Congresos</strong>:<br />La preparación de 2 mesas redondas para el congreso SIAC 2024<br />-Fibrilación Auricular Postquirúrgica.<br />-El Manejo de Enfermedad Coronaria Estable.<br /><br /><strong>Publicaciones</strong>:</p><p>La preparación de un artículo sobre (Predictors of Arrhythmias after Pulmonary Endarterectomy). Este artículo se ha aceptado para publicar en la revista portuguesa de cirugía torácica cardiovascular</p><p><strong>Actividades educativas:</strong></p><p>La preparación de una serie de Webinars sobre algunos temas quirúrgicos de interés (pendiente la aseguración de financiación)</p><p>-Cirugía Coronaria de Mínima Invasión.</p><p>-Cirugía Mitral de Alta Complejidad.</p><p>-Cirugía de la Fibrilación Auricular.</p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Víctor Rafael Bucheli Enríquez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Marcelo Antonio Nahin",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Carolo Riera-Kinkel",
+      "detalle": "",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Cirugía Cardiovascular",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-electro-siac",
+  "titulo": "Consejo Electro SIAC",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-electro-siac-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Laiden Suárez Fuster",
+      "detalle": "Directora",
+      "texto": "",
+      "pais": "Rep. Dominicana",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>Agrupar a las Sociedades de Cardiología de América Latina para promover la investigación, docencia y divulgación de conocimientos relacionados a las arritmias, electrocardiografía, estimulación cardíaca y prevención de muerte súbita. Promover la salud cardiovascular óptima en la población de las Américas mediante la educación y desarrollo profesional.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>VISION: generar interés e intercambio de conocimientos y actividades científicas entre las diferentes áreas de la cardiología y especialidades médicas afines, para la prevención y tratamiento de vanguardia de los trastornos del ritmo que acompañan a las enfermedades cardiovasculares.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p>1) Actividades científicas en línea (Webinar/Entrevistas/podcast)<br />– Producción de 2-3 sesiones Webinar con temas novedosos y de vanguardia en el campo de las arritmias, con participación multidisciplinaria de miembros de distintos Consejos.<br />– Entrevistas y podcast en eventos globales (ACC, HRS, LAHRS, ESC) con líderes de opinión en el área de arritmias y muerte súbita cardíaca.<br />2) Publicaciones para página WEB SIAC-ElectroSIAC<br />– Comentarios editoriales de artículos y otras publicaciones relevantes de las arritmias y dispositivos de estimulación cardíaca.<br />– Recomendaciones y divulgación de publicaciones de miembros del Consejo Electro-SIAC<br />3) Publicaciones en colaboración con otros Consejos SIAC y/o Sociedades internacionales<br />– Participación en la elaboración de artículos, consensos, suplementos, capítulos de libros y otros documentos científicos en colaboración con sociedades regionales y Consejos SIAC.<br />4) Participación en Congresos y eventos regionales organizados por sociedades miembros de SIAC y sociedades internacionales (ACC, LAHRS, HRS)<br />5) Colaboración con SIAC Comunidad en eventos para público general enfocados a la prevención y tratamiento oportuno de enfermedades cardiovasculares relacionadas con las arritmias.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "¿Qué es la Alianza contra la Muerte Súbita?",
+    "contenido": "<p>En el mes de Febrero del año 2007 se estableció formalmente la ALIANZA CONTRA</p><p>LA MUERTE SUBITA organizada por la Sociedad Interamericana de Cardiología,  por la iniciativa de los Doctores Jesús Antonio González Hermosillo en ese entonces Secretario-Tesorero de la Sociedad, el Dr. Marco A. Martínez Ríos, en ese entonces Presidente y el Dr. Manlio Fabio Márquez Murillo, actual Coordinador del Consejo de Electrocardiología, Arritmias y Muerte Súbita (ElectroSIAC).</p><p>El fundamento de la Alianza fue la necesidad de coordinar esfuerzos por parte de las diferentes Sociedades Médicas del continente Americano para homogeneizar los estándares de calidad en atención cardiovascular en el tema de la Muerte Súbita Cardíaca, a través de varias acciones siendo consideradas como principales las siguientes:</p><p>1.Conseguir el reconocimiento por parte de las autoridades sanitarias del hecho de que la muerte súbita representa un problema de salud pública.</p><p>2.Contar con estadísticas veraces de la epidemiología de la muerte súbita en los diferentes países del continente Americano para tener una mejor idea del problema real al que nos enfrentamos.</p><p>3.Alertar a la población que puede ser prevenible para que busque atención médica y de esta manera se logre, en un futuro cercano, disminuir su incidencia.</p><p>4.Conocer la tasas de utilización de los diferentes dispositivos de estimulación eléctrica implantables diseñados para prevenirla (marcapasos, resincronizadores y desfibriladores) en cada país del continente.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Directorio",
+    "contenido": "<p>Coordinador de la Alianza: Dr.</p><p>Coordinador de la Alianza: Dr. Manlio Fabio Márquez Murillo – México</p><p>Secretaria: Dra. Elaine Núnez Ayala – República Dominicana</p><p>Secretaria Ejecutiva SIAC: Lic. Estefania Cruz</p><p>Directora General SIAC: Lic. Araceli Delgado</p><p>Contacto: <a href=\"mailto:siac@siacardio.com\" target=\"_blank\" rel=\"noopener noreferrer\">siac@siacardio.com</a> y <a href=\"mailto:estefania.cruz@siacardio.com\" target=\"_blank\" rel=\"noopener noreferrer\">estefania.cruz@siacardio.com</a></p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Información para pacientes",
+    "contenido": "<p><strong><em>Muerte Súbita:</em></strong></p><p>– Información en español sobre muerte súbita cardíaca</p><p><em><a href=\"https://issuu.com/someec/docs/revista_cardiolog_a_y_arritmias_1\" target=\"_blank\" rel=\"noopener noreferrer\">https://issuu.com/someec/docs/revista_cardiolog_a_y_arritmias_1</a></em></p><p>– Información en español sobre Síndromes Hereditarios de Muerte Súbita:</p><p>Fundación SADS: <a href=\"https://www.sads.org.mx/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.sads.org.mx/</a></p><p>– Listado de medicamentos prohibidos en síndromes de QT Largo:</p><p><em>QTdrugs en: </em><em><a href=\"https://www.crediblemeds.org/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.crediblemeds.org</a></em></p><p>– Listado de medicamentos prohibidos en síndrome de Brugada:</p><p>Brugada Drugs: <a href=\"http://www.brugadadrugs.org/\" target=\"_blank\" rel=\"noopener noreferrer\">www.brugadadrugs.org</a></p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Reglamento Aval SIAC de centros RCP",
+    "contenido": "<p><strong><a href=\"semilla:2506-REGLAMENTO-Aval-SIAC-de-centros-de-RCP.pdf\">Descargar Reglamento</a></strong></p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "¡Únete!",
+    "contenido": "<p><strong><a href=\"semilla:2506-SOLICITUD-MIEMBRO-ALIANZA.pdf\">¿Cómo convertirse en miembro de la Alianza?</a></strong></p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Marcio Sturmer",
+      "detalle": "",
+      "texto": "",
+      "pais": "Canadá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Hugo Arguedas Jiménez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Costa Rica",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Daniel Víctor Ortigoza",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Diego Ricardo Egas Proaño",
+      "detalle": "",
+      "texto": "",
+      "pais": "Ecuador",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Valentina Agorrody Vidal",
+      "detalle": "",
+      "texto": "",
+      "pais": "Uruguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Ana Cecilia González",
+      "detalle": "",
+      "texto": "",
+      "pais": "Perú",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Iván Mendoza Brito",
+      "detalle": "",
+      "texto": "",
+      "pais": "USA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Eduardo del Río Bravo",
+      "detalle": "",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo ElectroSIAC",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-emergencias-cardiovasculares",
+  "titulo": "Consejo Emergencias Cardiovasculares",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-emergencias-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Miguel Quintana",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Joaquín Perea",
+      "detalle": "Secretario",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>Difundir y mejorar el conocimiento sobre temas de la emergencia cardiovascular y la cardiología crítica.<br />-Actividad docente<br />-Participación activa en congresos<br />-Investigación<br />-Redes y nexos entre las diferentes sociedades científicas que integran la SIAC<br />-Vínculos con profesionales de diferentes países<br />-Guías de Práctica Clínica</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>Desarrollar para toda América la Sub Especialidad de Medicina Crítica Cardiovascular y Emergencias Cardiovasculares.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p>1. Actividades Científicas anuales<br />a. Webinar de los 3 Congresos Importantes ACC/ESC/AHA. b. Simposio Internacional de Cuidados Intensivos Cardiovasculares con el Consejo de Cardiología Crítica de la Sociedad Colombiana de Cardiologia, Octubre 2024.<br />c. Ateneos virtuales de temas de Medicina Crítica Cardiovascular<br />d. Simposio Virtual a fin de año sobre los temas más relevantes de CCU</p><p>2. Congreso SIAC<br />Organización de 2 mesas de cardiología crítica<br />Propuesta a CIFACA una mesa conjunta sobre ICA como una 3ª mesa<br /><br />3. Registros<br />1 publicación con los resultados grales. <br />Subestudios abiertos a propuestas de los miembros<br />1 Registro TEP</p><p>4. Consensos<br />3 consensos: TEP, ICA, POP de CCV</p><p>5. Actualización y ampliación del libro de Cardiología Crítica</p><p>6. Análisis de trabajos relevantes para la página web y revistas de la SIAC<br />4 actualizaciones por año<br />Review</p><p>7. Actualización y Modificación del logo del Consejo (ya realizado)</p><p>8. Simposios presenciales del Consejo al menos una vez al año con otras sociedades científicas locales<br />9. Mejoría de la comunicación del Consejo por medio de sus redes sociales en coordinación con la de SIAC con el Dr. Gonzalo Pérez</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Publicaciones planificadas 2025 y 2026",
+    "contenido": "<p> Proyecto: Registro de Infarto Agudo de Miocardio en LATAM: Se presentó y publicó en la revista RIAC en el marco del congreso SIAC 2025.  Libro de Cardiología Crítica. Presentación Congreso México 2024. Ampliación para el 2026.<br /> Encuesta Infarto en Latinoamérica. Publicada en revista SIAC<br /> Documento de posición de reperfusión en infarto. Publicado en Archivos<br />Mexicano de cardiología.<br /> Comentario de Trabajos publicados en congresos en página web SIAC. Review sistemáticos o Consensos de Embolismo Pulmonar, Crisis hipertensiva, POP de Cirugía Cardiovascular e Insuficiencia Cardíaca Aguda.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Delegados",
+    "contenido": "<p>Juan Pablo Costabel (Argentina)</p>",
+    "items": []
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Emergencias Cardiovasculares",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-enfermedad-de-chagas",
+  "titulo": "Consejo Enfermedad de Chagas",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-chagas-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Luisa Fernanda Aguilera Mora",
+      "detalle": "Directora",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Andrés Felipe Miranda Arboleda",
+      "detalle": "Vice Director",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Federicho Asch",
+      "detalle": "Secretario",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "Mejorar por medio de academia, publicaciones  y acciones sociales, la atención a las personas que viven con Enfermedad de Chagas.",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "“–Conformación de un grupo mundial de organizaciones, instituciones y personas naturales con interés y pasion en cardiopatía chagasica para liderar iniciativas regionales y globales para la lucha contra esta enfermedad.\n–Coordinar una reunión anual de los actores involucrados en el diagnostico y manejo de al enfermedad que liderados por la SIAC tracen una hoja de ruta que permita trazar un derrotero a seguir en los próximos dos años.\n–Participación en al menos dos documentos tipo guía, statement o position paper con participación activa de la SIAC.\n–Publicación de al menos dos documentos al año en revistas indexadas internacionales sobre el tema con participación de miembros del consejo.\n–Organización de los simposios dentro del marco de las actividades de la SIAC.\n– Alimentación periódica con tópicos de interés y editoriales en la pagina de la SIAC.Búsqueda activa de sponsors y fondos para desarrollar las actividades del consejo.\n–Participación activa en iniciativas regionales o globales para la lucha contra la enfermedad de chagas.”",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p>– Lanzamiento de la encuesta Conocimiento médico en Cardiopatía Chagásica KAP-CHAGAS LATAM.<br />Propuesta de creación de Guías Latinoamericanas de manejo de Enfermedad de Chagas</p><p>Uso masivo de material social para educación sobre la enfermedad</p><p>Redacción de al menos 2 docuemntos científicos</p><p>Actividad des concientización durante le día mundial de la Enfermedad de Chagas.</p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr Adolfo Chavez Mendoza",
+      "detalle": "",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Enrique Alexander Berrios",
+      "detalle": "",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Gustavo Duran",
+      "detalle": "",
+      "texto": "",
+      "pais": "Bolivia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Luis Eduardo Echeverria",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Rachel Marcus",
+      "detalle": "",
+      "texto": "",
+      "pais": "Estados Unidos",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Koji Ishino",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Hugo Buhezo Arancibia",
+      "detalle": "",
+      "texto": "",
+      "pais": "Bolivia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Mario Principato",
+      "detalle": "",
+      "texto": "",
+      "pais": "Buenos Aires, Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Justo Carbajales",
+      "detalle": "",
+      "texto": "",
+      "pais": "Buenos Aires, Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Jaime Alberto Gómez Rosero",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Adriana Gonzalez Martinez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Enfermedad de Chagas",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-enfermedad-valvular",
+  "titulo": "Consejo Enfermedad Valvular",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-enfermedad-valvular-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Karen Alexandra Dueñas Criado",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "Promover la salud cardiovascular en la población de las Américas mediante la educación de la comunidad y la educación médica continuada, favoreciendo a través de la agrupación de las sociedades de Cardiología de todos los países de América, actividades de educación, docencia e investigación sobre la prevalencia, incidencia, detección temprana, manejo óptimo y prevención de la enfermedad valvular en la región.",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>Ser reconocido como referentes en la región de las Américas por la realización de actividades científicas y educativas relacionadas a la prevención, diagnóstico y tratamiento de la enfermedad valvular.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p>Primera propuesta: solicitar a cada país un representante y lograr una representación de todos los países miembros.<br />Avance: Logramos integrar 12 países nos faltan Nos faltan 15 países.</p><p>Segunda propuesta: analizar realizar estatutos para el consejo.<br />Avance: se elaboraron<br />Documento con misión y visión<br />Documento con estatutos y reglamento.</p><p>PLAN DE TRABAJO</p><ul><li>Participación en el Congreso SIAC anual programación capítulo valvulopatías</li><li>Webinar bimensual a futuro 1 por país.</li><li>Podcast: enfermedad valvular / Instagram</li><li>Editoriales SIAC</li><li>Suplemento en Revistas Indexadas</li><li>Investigación multicéntrica.</li><li>Congreso en enfermedad valvular cardiaca LATAM 2024 avalado por Siac.</li></ul>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Mariano Luis Fanconi",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Jose Rosales Rosales",
+      "detalle": "",
+      "texto": "",
+      "pais": "Perú",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Julia Aramburu Montevideo",
+      "detalle": "",
+      "texto": "",
+      "pais": "Uruguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Claudine Coronel",
+      "detalle": "",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Ezequiel Guzzeti",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina / Canadá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Pedro Grazianii",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Samuel Cordova Alvestegui",
+      "detalle": "",
+      "texto": "",
+      "pais": "Chile",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Alex Felix",
+      "detalle": "",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Saravia",
+      "detalle": "",
+      "texto": "",
+      "pais": "Nicaragua",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Edgar Fuentes Molina",
+      "detalle": "",
+      "texto": "",
+      "pais": "Costa Rica",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Zuilma Vasquez",
+      "detalle": "",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Roberto Colque",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina (FAC)",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Enfermedad Valvular",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-enfermeria-y-tecnicos-en-cardiologia",
+  "titulo": "Consejo Enfermería y Técnicos en Cardiología",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-enfermeria-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Andrea Buitrago Malaver",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Paula Soto",
+      "detalle": "Secretario",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p>Las actividades proyectadas para 2024 se establecieron en 4 enfoques de la siguiente manera:<br />1. Trabajo Colaborativo Inter disciplinario<br />a. Consolidar el grupo y trabajar para mantenerlo activo.<br />b. Vinculación de enfermeros en las actividades de los demás Consejos.<br />c. Enviar invitación a presidentes de Asociaciones y Sociedades afiliadas a SIAC para designar<br />representante ante el Consejo.<br />2. Academia<br />a. Participación en el programa del 31 Congreso SIAC 2024 (5 al 7 de junio de 2024).<br />b. Simposio de Enfermería Cardiovascular en asocio con la Sociedad Colombiana de Cardiología y<br />Cirugía Cardiovascular, evento a desarrollarse en modalidad híbrida el 5 de mayo de 2024.<br />3. Investigación<br />a. Medición adherencia en patología cardiovascular (protocolo que está en proceso de elaboración<br />para presentar en SIAC Academia y empezar a reclutar muestra).<br />4. Publicación<br />a. Consenso sobre calidad de vida en el paciente con insuficiencia cardíaca.<br />b. Artículo sobre alfabetización en salud cardiovascular para enviar a la Revista SIAC.<br />5. Proyección Social<br />a. Manual de pautas para promoción de la salud cardiovascular dirigido a la comunidad.<br />b. Incluir información del Consejo en la página de la SIAC.<br />c. Programa educativo para pacientes en temas de salud cardiovascular.</p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Belén Navarro",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Javier García Niebla",
+      "detalle": "",
+      "texto": "",
+      "pais": "España",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Jesús González",
+      "detalle": "",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Enfermería y Técnicos en Cardiología",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-siac-prevent",
+  "titulo": "Consejo SIAC Prevent",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-siac-prevent-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Osiris Valdez",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "R. Dominicana",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "La misión del Consejo de Prevención Cardiovascular es reducir la carga de enfermedades cardiovasculares a través de estrategias de prevención efectivas. Sus actividades se centran en la promoción de la adopción de estilos de vida saludables, la identificación y control de los factores de riesgo cardiovascular, la difusión de conocimientos actualizados sobre prevención cardiovascular y el fomento de la investigación en este campo.",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "La visión es llegar a ser los referentes y los promotores de la prevención cardiovascular integral inclusive desde el embarazo, infancia y adolescencia como la aproximación más costo efectiva a la epidemia de la ECVA en América.",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p>Entre las funciones del Consejo se encuentran:</p><p>1-Desarrollar y difundir guías y recomendaciones basadas en evidencias científicas para la prevención cardiovascular.</p><p>2-Organizar eventos científicos, simposios y cursos de educación médica continua enfocados en la prevención cardiovascular.</p><p>3-Establecer colaboraciones con otras organizaciones nacionales e internacionales relacionadas con la prevención cardiovascular.</p><p>4-Diseño, desarrollo y asesoría de protocolos de investigación epidemiológica para conocer el impacto y el grado de control de los factores de riesgo para ECVA en América</p><p>5-Fomentar la investigación en prevención cardiovascular a través de la concesión de becas y premios.</p><p>6-Colaborar con entidades gubernamentales y no gubernamentales en la implementación de programas de prevención cardiovascular a nivel comunitario.</p><p>7-Promover la conciencia pública sobre la importancia de la prevención cardiovascular a través de campañas de sensibilización y educación.</p><p>El Consejo de Prevención Cardiovascular de la Sociedad Interamericana de Cardiología desempeña un papel fundamental en la lucha contra las enfermedades cardiovasculares, que representan una de las principales causas de morbilidad y mortalidad en la región. A través de su enfoque multidisciplinario y su compromiso con la excelencia científica, busca mejorar la salud cardiovascular de la población y contribuir a la reducción de la carga de enfermedades cardiovasculares en el continente americano.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Un hito histórico para la SIAC",
+    "contenido": "<p>La creación del Grupo de Trabajo de Cardiogeriatría marca un antes y un después en la Sociedad Interamericana de Cardiología (SIAC). Surge como respuesta al desafío del envejecimiento acelerado en las Américas y su impacto creciente en la salud cardiovascular.</p><p>Este grupo nace en 2025, en la presidencia de la SIAC con la Dra. Ana Múnera, como parte de una visión institucional que reconoce la urgencia de integrar el enfoque geriátrico a la cardiología moderna. Desde sus primeras etapas contó con un liderazgo coordinador capaz de transformar la idea en un proyecto sólido y con proyección continental, bajo la dirección del Dr. Henry De Las Salas.</p><p>Su creación y desarrollo inicial han contado con el respaldo y la articulación estratégica de SIACPREVENT, cuyo apoyo ha sido clave para consolidar la estructura, promover su agenda científica y asegurar la continuidad de sus actividades académicas como el CardioGeriatría SUMMIT 2025 en Perú.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Estructura y representación",
+    "contenido": "<ul><li><strong>Director</strong>: Dr. Henry De Las Salas </li><li><strong>Secretario</strong>: Dr. Amir Gómez León (México)</li><li><strong>Vocales fundadores</strong>:<ul><li>Dra. Mildren A. del Sueldo (Argentina)</li><li>Dr. Jerson Quitián (Colombia)</li><li>Dra. Lívia da Mata Lara (Brasil)</li><li>Dr. Miguel Camafort (España)</li><li>Miembros. </li></ul></li></ul>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Objetivos estratégicos",
+    "contenido": "<ul><li><strong>Académicos</strong> – Educación médica continua y consensos clínicos adaptados al paciente mayor.</li><li><strong>Científicos</strong> – Investigación regional en envejecimiento cardiovascular, fragilidad y multimorbilidad.</li><li><strong>Institucionales</strong> – Representación de la SIAC en foros internacionales y protagonismo Cardiogeriátrico en sus congresos.</li><li><strong>Sociales</strong> – Atención ética, funcional y equitativa para los adultos mayores con enfermedades cardiovasculares.</li></ul>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Proyectos activos",
+    "contenido": "<ul><li>Libro oficial: II Clínicas Interamericanas de Cardiología (2025)</li><li> Curso Virtual SIAC (2025). </li><li> RECARGSIAC (desde julio 2025): Encuesta latinoamericano sobre fragilidad cardiovascular, funcionalidad y decisiones terapéuticas reales</li></ul>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Proyección 2025–2027",
+    "contenido": "<ul><li>Simposios internacionales</li><li>Publicaciones en RIAC y revistas indexadas</li><li>Análisis de datos de RECARGSIAC</li></ul>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>Con liderazgo compartido, ciencia de excelencia y compromiso humano, el Grupo de Cardiogeriatría de la SIAC se proyecta como la plataforma de referencia en las Américas para transformar el cuidado cardiovascular de la persona mayor.</p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Carlos Ponte",
+      "detalle": "",
+      "texto": "",
+      "pais": "Venezuela",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Fernando Wyss",
+      "detalle": "",
+      "texto": "",
+      "pais": "Guatemala",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Adriana Puente",
+      "detalle": "",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Mónica Acevedo",
+      "detalle": "",
+      "texto": "",
+      "pais": "Chile",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Daniel Piskorz",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Percy Berropsi",
+      "detalle": "",
+      "texto": "",
+      "pais": "Perú",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Máxima Méndez",
+      "detalle": "",
+      "texto": "",
+      "pais": "República Dominicana",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Liliana Cárdenas",
+      "detalle": "",
+      "texto": "",
+      "pais": "Ecuador",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo SIACPrevent",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-cifacah",
+  "titulo": "Consejo CIFACAH",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-cifacah-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr Walter Alarco",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>Promover el trabajo conjunto para el desarrollo, en el continente, de la investigación, prevención, diagnóstico y tratamiento de la Insuficiencia Cardíaca y de la Hipertensión Pulmonar con medidas tendientes al cumplimiento y adherencia a las guías y recomendaciones de manejo y al logro de disminuir sus complicaciones y desenlaces fatales, en el corto y largo plazo.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>“-Participar en las actividades académicas de Falla Cardiaca e Hipertensión Pulmonar que se realicen dentro de los eventos académicos de la SIAC y los nacionales y regionales organizados o avalados por las Sociedades Científicas de los países miembros de SIAC.</p><p>-Elaborar consensos o guías de manejo de distintos aspectos del paciente con insuficiencia cardíaca e hipertensión pulmonar con el fin de orientar el diagnóstico y tratamiento, la optimización de recursos y la educación del personal de salud sobre estos aspectos.</p><p>-Participar en las actividades de promoción, educación y difusión de Falla Cardiaca e Hipertensión Pulmonar dirigidas a la comunidad por la SIAC o que se realizan a nivel nacional o regional y que son organizadas o avaladas por las Sociedades Científicas de los países miembros de SIAC.</p><p>-Trabajar en la facilitación o implementación de clínicas o programas de falla cardiaca para que sean coordinados por médicos de atención primaria (médicos generales, médicos internistas, médicos familiares), cardiólogos y/o especialistas de falla cardiaca.</p><p>-Trabajar en la capacitación del personal de enfermería para que participen activamente en el desarrollo y funcionamiento de las clínicas de falla cardiaca que se habrán de implementar en los diferentes niveles de atención en salud o complejidad según las necesidades que aplican para cada país.”</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p>Propuesta de actividades académicas CIFACAH 2024:</p><p>A cargo del Comité de Educación Continua del Consejo de Falla Cardíaca e Hipertensión pulmonar</p><p>Se realizarán 2 tipo de actividades y todas serán virtuales.</p><p>-Novedades sobre insuficiencia cardíaca e hipertensión pulmonar que se hayan presentado en los congresos internacionales de Cardiología y de Falla Cardíaca.</p><p>-Ateneos (casos clínicos) presentados por los Capítulos/Consejos de Insuficiencia Cardíaca de una Sociedad de Cardiología afiliada a SIAC.</p><p>Ateneos (casos clínicos) organizados por los Capítulos/Consejos de Insuficiencia Cardíaca de una Sociedad de Cardiología afiliada a SIAC:</p><p>Ateneo No. 1: Fecha tentativa: martes 30/04/24 – Sociedad Argentina de Cardiología (SAC) – Tema del caso clínico: Congestión intrahospitalaria.</p><p>Ateneo No. 2: Fecha tentativa: martes 18/06/24 – Sociedad Colombiana de Cardiología y Cirugía Cardiovascular (SCC) – Tema del caso clínico: Transición post alta.</p><p>Ateneo No. 3: Fecha tentativa: martes 06/08/24 – Sociedad Chilena de Cardiología y Cirugía Cardiovascular (SOCHICAR) – Tema del caso clínico: Atención primaria.</p><p>Ateneo No. 4: Fecha tentativa: martes 22/10/24 – Sociedad Paraguaya de Cardiología y Cirugía Cardiovascular (SPCyCC) – Tema del caso clínico: Manejo de insuficiencia cardíaca y comorbilidades.</p><p>Novedades sobre insuficiencia cardíaca e hipertensión pulmonar en los congresos internacionales de Cardiología:</p><p>ACC: martes 16/4/24.</p><p>ESC HF: martes 21/5/24.</p><p>ESC: martes 10/09/24.</p><p>HFSA: martes 08/10/24.</p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Amada Alvarez Sangabriel",
+      "detalle": "",
+      "texto": "",
+      "pais": "México – SMC",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Alex Rivera Toquica",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Alexander Romero",
+      "detalle": "",
+      "texto": "",
+      "pais": "Panamá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Daniel Quesada Chaves",
+      "detalle": "",
+      "texto": "",
+      "pais": "Costa Rica",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Felipe Fernández",
+      "detalle": "",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Enrique Fairman",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Yolanda Figueroa",
+      "detalle": "",
+      "texto": "",
+      "pais": "Puerto Rico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Eduardo Roque Perna",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "CIFACAH",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-fiebre-reumatica-y-enfermedad-reumatica-cardiaca",
+  "titulo": "Consejo Fiebre Reumática y Enfermedad Reumática Cardíaca",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-fiebre-reumatica-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Guilherme Spina",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "Difusión de información científica sobre la enfermedad reumática con especial énfasis en el comprometimiento cardiológico y los tópicos asociados de una manera crítica y práctica, basada en revisión de la literatura por expertos en el área.\nConstruir una interfase científica y clínica con otros consejos y con sociedades internacionales de cardiología y otras áreas.\nContribuir a consolidar la excelencia clínica de los miembros SIAC\nConstruir un panorama de la carga y el impacto de la cardiopatía reumática en América Latina, tratando de construir un documento conjunto para sensibilizar los gobiernos, las sociedades civiles, interesadas y organizaciones internacionales sobre la necesidad de acciones globales para controlar la cardiopatía reumática en el continente.",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>Ser la entidad referente para América Latina en el reconocimiento, prevención y manejo de la enfermedad reumática cardiaca. </p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "A) Publicación de editoriales críticos sobre temas relevantes acerca de los diferentes tópicos que involucran las cardiopatías reumáticas / Guías (de reciente actualización) de importancia en el área. (ACC / AHA / WHF)\nB) Colaboración con la nueva guía de fiebre reumática a ser publicada por la Organización Mundial de la Salud (OMS).\nC) Organización de un Webinar sobre el tópico Cardiopatía Reumática que involucre una interacción en los idiomas español, inglés y portugués.\nD) Promover vínculos entre Brasil y los países de habla hispana en el SIAC para fortalecer la discusión y generar planes de trabajo en conjunto.\nE) Creación de proyecto “Clínicas cardiológicas sobre Enfermedad Reumática”\nF) Colaborar en futuros congresos y webinars del SIAC.\nG) La evaluación de la situación actual de la cardiopatía reumática en países desarrollados, por la confección de un documento conjunto dirigido a los gobiernos, sociedades civiles, organizaciones internacionales y otros interesados acerca de la necesidad de acciones globales para el control de la cardiopatía reumática en la región.",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Andrea Beaton",
+      "detalle": "",
+      "texto": "",
+      "pais": "EE.UU",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Bruno Nascimento",
+      "detalle": "",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Ana Myriam Schroh",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Oscar Eduardo Pisano",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dennis Orozco Matamoros",
+      "detalle": "",
+      "texto": "",
+      "pais": "Costa Rica",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Alexander Romero Guerra",
+      "detalle": "",
+      "texto": "",
+      "pais": "Panamá",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Gisselle Ramirez",
+      "detalle": "",
+      "texto": "",
+      "pais": "República Dominicana",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Carlos Mas Romero",
+      "detalle": "",
+      "texto": "",
+      "pais": "Costa Rica",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Gilberto Vargas Alarcón",
+      "detalle": "",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Maria del Carmen Cabrera",
+      "detalle": "",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Porfirio Nordet Cardona",
+      "detalle": "",
+      "texto": "",
+      "pais": "Cuba",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Marcelo Luiz Campos Vieira",
+      "detalle": "",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Rebeca Mariel Flor Granada",
+      "detalle": "",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Sara Elena Mendoza Crespo",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Fiebre Reumática",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-lideres-emergentes",
+  "titulo": "Consejo Líderes Emergentes",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-lideres-emergentes-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Andrés Felipe Miranda Arboleda",
+      "detalle": "Co-Director",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Edmundo Jordán",
+      "detalle": "Co-Director",
+      "texto": "",
+      "pais": "Puerto Rico",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>Crear un grupo de jóvenes (menores de 40 años) cardiólogos, estudiantes de medicina, Fellows/residentes en cardiología que permita potenciar el talento de éstos mediante actividades educativas, de investigación, participaciones en conferencias y jornadas científicas, publicaciones y formación como líderes de opinión.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>La formación de nuestros medicos jovenes del continenete es altamente heterogénea en las distintas regiones. Por lo tanto, nuestra visión es colaborar en el proceso educativo continental para lograr una mayor equidad, específicamente en las áreas que conciernen a la investigación clínica.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<p>ACTIVIDADES VIRTUALES<br />1.Cursos sobre liderazgo, investigación clínica, metodología y redacción de artículos científicos.<br />2.Networking/Mentoring: Identificación de mentores y colaboradores que puedan potenciar el talento de los miembros del programa a través de tareas colaborativas según sus áreas de interés.<br />3.Redacción de editoriales/comentarios sobre artículos científicos de alto impacto en el sitio web de SIAC.<br />4.Participación activa en estudios de investigación de la SIAC.<br />5.Participación en documentos – consensos de la SIAC.<br />6.Diseñar y liderar al menos 1 (un) proyecto de investigación como primer autor.</p><p>PRESENCIALES: Durante el congreso SIAC (Anual)</p><p>1.Presentación de trabajos de investigación (Abstracts y posters) y casos clínicos.<br />2.Participación como panelistas o conferencistas.</p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Sol Song",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Reem Al Rawi",
+      "detalle": "",
+      "texto": "",
+      "pais": "Canada",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Amin Meghdadi Esfahni",
+      "detalle": "",
+      "texto": "",
+      "pais": "Canada",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Leo Jing",
+      "detalle": "",
+      "texto": "",
+      "pais": "Canada",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Arshdeep Raul",
+      "detalle": "",
+      "texto": "",
+      "pais": "Canada",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Nathan Jiang",
+      "detalle": "",
+      "texto": "",
+      "pais": "Canada",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Danilo Weir Restrepo",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "David Aristizabal Colorado",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Maria Antonia Mesa",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "David Gabriel David Pardo",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Camilo Andrés Calderón",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Juan David Orozco Burbano",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Camilo Gomez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Jessica Hernandez Duran",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Alwis Jeaniell Vega Cataño",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Jaime Alberto Gomez Rosario",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Alex Sotmayor",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Santiago Benjumea Henao",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Juan Andrés Muñoz Lopez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "José Luis Morales",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Laura Lopez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Santiago Sierra Castillo",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Jennifer Pamela Picon Rodriguez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Ecuador",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Andrés Arteaga",
+      "detalle": "",
+      "texto": "",
+      "pais": "Ecuador",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Juan Carlos Diaz Heredia",
+      "detalle": "",
+      "texto": "",
+      "pais": "Ecuador",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Will Lavercombe",
+      "detalle": "",
+      "texto": "",
+      "pais": "EEUU",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Santiago Callegari",
+      "detalle": "",
+      "texto": "",
+      "pais": "EEUU",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Fabio Parada",
+      "detalle": "",
+      "texto": "",
+      "pais": "Guatemala",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Edgar Rosales",
+      "detalle": "",
+      "texto": "",
+      "pais": "Guatemala",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Rodrigo Núñez Méndez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Fernando Rivera-Theurel",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "MARIA ISABEL SANCHEZ MARTINEZ",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Maribel Jimenez",
+      "detalle": "",
+      "texto": "",
+      "pais": "Mexico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Diego Aguirre Villegas",
+      "detalle": "",
+      "texto": "",
+      "pais": "MExico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Wagner Rios-Garcia",
+      "detalle": "",
+      "texto": "",
+      "pais": "Perú",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Diego Chambergo",
+      "detalle": "",
+      "texto": "",
+      "pais": "Perú",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Jhonatan Nina",
+      "detalle": "",
+      "texto": "",
+      "pais": "Perú",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Líderes Emergentes",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-medicina-interna",
+  "titulo": "Consejo Medicina Interna",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-medicina-interna-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Ana Isabel Barrientos",
+      "detalle": "Directora",
+      "texto": "",
+      "pais": "Honduras",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "Contribuir desde el campo de la Medicina Interna al avance de la Cardiologia y al Cardio-Metabolismo",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "En relacion a SIAC, la vision de nuestro grupo se cierne en torno a la contribucion de la medicina interna al avance del conocimiento de la ciencia en aspectos cardiometabolicos.",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "1-intercambio de literatura;\n2- presentacion en Congreso SIAC y otras actividades presenciales.",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Miguel Camafort Babkowski",
+      "detalle": "",
+      "texto": "",
+      "pais": "Espana",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dora Ines Molina",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Nuria Reynoso",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo Medicina Interna",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-siacomunidad",
+  "titulo": "Consejo SIAComunidad",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-siac-comunidad-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dra. Yoloxochitl García",
+      "detalle": "Directora",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. Alex Rivera Toquica",
+      "detalle": "Co-Director",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>Agrupar a las sociedades de Cardiología de todos los países de América para el progreso de la cardiología, promover la investigación, la docencia y la asociación de médicos, cirujanos e investigadores especializados en la salud cardiovascular óptima de la mujer en la población de las Americas mediante la educación y el desarrollo profesional.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>Ser reconocido como una referencia en el incentivo y realización de actividades científicas y educativas relacionadas a la prevención, diagnóstico y tratamiento de la enfermedad CV en la mujer.</p>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Paola Varleta",
+      "detalle": "",
+      "texto": "",
+      "pais": "Chile",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Ysmenia Diez Perez",
+      "detalle": "",
+      "texto": "",
+      "pais": "República Dominicana",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Edmundo Jordan",
+      "detalle": "",
+      "texto": "",
+      "pais": "Puerto Rico",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Carlos Ponte",
+      "detalle": "",
+      "texto": "",
+      "pais": "Venezuela",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Gustavo Escalada",
+      "detalle": "",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Renato Alves",
+      "detalle": "",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Sonia Constantini",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Fernando Machado",
+      "detalle": "",
+      "texto": "",
+      "pais": "Uruguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Jannes Buelvas",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Bibiana Rubilar",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Luz Cabral",
+      "detalle": "",
+      "texto": "",
+      "pais": "Paraguay",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Marildes Castro",
+      "detalle": "",
+      "texto": "",
+      "pais": "Brasil",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Norberto Bornancini",
+      "detalle": "",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Alex Rivera",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Almonte Claudia",
+      "detalle": "",
+      "texto": "",
+      "pais": "República Dominicana",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Buitrago Andrea",
+      "detalle": "",
+      "texto": "",
+      "pais": "Colombia",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Luisa Aguilera",
+      "detalle": "",
+      "texto": "",
+      "pais": "México",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Consejo SIAComunidad",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-enfermedades-infecciosas-y-corazon",
+  "titulo": "Consejo Enfermedades Infecciosas y Corazón",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-enfermedades-infeccionas-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Iván Mendoza",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. Karina González",
+      "detalle": "Secretario",
+      "texto": "",
+      "pais": "",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>Promocionar y fomentar el conocimiento del impacto de las enfermedades infecciosas que afectan el corazón en la región de las Américas y a nivel global, a través de estrategias poblacionales e individuales, basadas en modelos de gestión eficientes, equitativos, universales y con elevados estándares de calidad, sustentados en programas de educación, con alto grado de profesionalismo y responsabilidad social. </p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Visión",
+    "contenido": "<p>Ser reconocidos en la Américas y a nivel mundial, como un grupo de referencia en  la promoción de la atención, docencia e investigación en estas enfermedades. </p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<ol><li>Participar en las actividades científicas de la SIAC, incluyendo las Mesas Redondas, presentación de comunicaciones libres, colaboración como revisor, publicaciones y otras actividades que la Directiva de SIAC considere.</li><li>Reunión Anual. Se llevará a cabo durante el Congreso de la Sociedad Interamericana de Cardiología del año 2026 en Panamá.</li><li>Reuniones periódicas: Se realizarán dos reuniones al año, de manera presencial y/o a través de medios electrónicos con el fin de analizar:<ol><li>Plan de trabajo anual que incluye eventos científicos, estudios y publicaciones.</li><li>Incorporación de nuevos miembros.</li></ol></li><li>Informe Anual El Coordinador del Consejo se encargará de realizar un informe anual de actividades el cual deberá:<ol><li>Presentar ante la reunión anual.</li><li>Enviar a la Directiva de la Sociedad Interamericana de Cardiología.</li></ol></li></ol>",
+    "items": []
+   },
+   {
+    "tipo": "personas",
+    "titulo": "Delegados",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. IVAN MENDOZA BRTTO",
+      "detalle": "",
+      "texto": "",
+      "pais": "USA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. GUSTAVO RESTREPO",
+      "detalle": "",
+      "texto": "",
+      "pais": "COLOMBIA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "CLAUDIA FRAGATA",
+      "detalle": "",
+      "texto": "",
+      "pais": "BRASIL",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. JUAN JUSTINIANO",
+      "detalle": "",
+      "texto": "",
+      "pais": "BOLIVIA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. ELIRUB ROJAS",
+      "detalle": "",
+      "texto": "",
+      "pais": "VENEZUELA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. PATRICIA PAZ SOLDEN PATIÑO",
+      "detalle": "",
+      "texto": "",
+      "pais": "BOLIVIA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. CAMILO ANDRES GOMEZ PACHON",
+      "detalle": "",
+      "texto": "",
+      "pais": "COLOMBIA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. ARACELIS GOMEZ",
+      "detalle": "",
+      "texto": "",
+      "pais": "REPUBLICA DOMINICANA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. LUIS BAEZA HERRERA",
+      "detalle": "",
+      "texto": "",
+      "pais": "MEXICO",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. JOSE MIGUEL TORRES VIERA",
+      "detalle": "",
+      "texto": "",
+      "pais": "CURAZAO",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. ANA MARIA MACEDO LINARES",
+      "detalle": "",
+      "texto": "",
+      "pais": "PERU",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. ALMA ESTELA ARRIOJA",
+      "detalle": "",
+      "texto": "",
+      "pais": "CHILE",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. ANGEL CEQUIER",
+      "detalle": "",
+      "texto": "",
+      "pais": "ESPAÑA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. MARIA NOVAL",
+      "detalle": "",
+      "texto": "",
+      "pais": "USA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. JOSE MEDINA INOJOSA",
+      "detalle": "",
+      "texto": "",
+      "pais": "USA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "FUNDADORA Dra. MILDREN DEL SUELDO.",
+      "detalle": "",
+      "texto": "",
+      "pais": "ARGENTINA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "FUNDADORA Dra. Ana G Munera",
+      "detalle": "",
+      "texto": "",
+      "pais": "COLOMBIA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "FUNDADOR Dr. ADRIAN BARANCHUK",
+      "detalle": "",
+      "texto": "",
+      "pais": "CANADA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. JUAN MARQUES",
+      "detalle": "",
+      "texto": "",
+      "pais": "MEXICO",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. PATRICIA PAZ SOLDAN",
+      "detalle": "",
+      "texto": "",
+      "pais": "BOLIVIA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dr. CAMILO GOMEZ",
+      "detalle": "",
+      "texto": "",
+      "pais": "COLOMBIA",
+      "imagen": null,
+      "url": null
+     },
+     {
+      "titulo": "Dra. ARACELIS GOMEZ",
+      "detalle": "",
+      "texto": "",
+      "pais": "REPUBLICA DOMINICANA",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Grupo de Trabajo Enfermedades infecciosas y corazón",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-grupo-de-trabajo-de-cardioproteccion",
+  "titulo": "Consejo Grupo de Trabajo de Cardioprotección",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2503-logos-consejos-cardio-proteccion-01-590x360.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Norberto Bornancini",
+      "detalle": "Coordinador",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Misión",
+    "contenido": "<p>El Grupo de Trabajo de Cardioprotección de la SIAC tiene como misión impulsar una cultura de prevención activa y respuesta inmediata ante emergencias cardiovasculares, fomentando la creación y certificación de espacios cardioprotegidos en instituciones públicas, privadas, educativas, deportivas y sociales, así como en los eventos organizados o avalados por la SIAC.</p>",
+    "items": []
+   },
+   {
+    "tipo": "texto",
+    "titulo": "Plan de trabajo",
+    "contenido": "<ol><li><strong>Promover la creación de espacios cardioprotegidos</strong> mediante la instalación de desfibriladores externos automáticos (DEA), capacitación en RCP y protocolos de emergencia.</li><li><strong>Asegurar que todas las actividades presenciales de la SIAC</strong> (congresos, talleres, reuniones científicas) cuenten con medidas mínimas de cardioprotección, incluyendo:<ul><li>Personal capacitado en RCP.</li><li>Presencia de DEA.</li><li>Coordinación con servicios de emergencia locales.</li></ul></li><li><strong>Asesorar a los capítulos nacionales y sociedades afiliadas</strong> sobre los pasos necesarios para certificar espacios cardioprotegidos en sus países.</li><li><strong>Colaborar en campañas educativas regionales</strong> para aumentar el conocimiento de la población sobre la importancia de actuar ante un paro cardíaco súbito.</li><li><strong>Desarrollar alianzas estratégicas</strong> con instituciones públicas, privadas y del sector salud, para impulsar políticas nacionales sobre cardioprotección.</li></ol>",
+    "items": []
+   },
+   {
+    "tipo": "articulos",
+    "titulo": "Artículos y webinars",
+    "contenido": "",
+    "tema": "Grupo de Cardio-protección",
+    "items": []
+   }
+  ]
+ },
+ {
+  "slug": "consejo-cosdiac",
+  "titulo": "Consejo COSDIAC",
+  "resumen": "",
+  "seccion": "consejo",
+  "imagen": "2611-Logo-COSDIAC-SIN-FONDO.webp",
+  "bloques": [
+   {
+    "tipo": "personas",
+    "titulo": "Autoridades",
+    "contenido": "",
+    "items": [
+     {
+      "titulo": "Dr. Nicolás Atamañuk",
+      "detalle": "Director",
+      "texto": "",
+      "pais": "Argentina",
+      "imagen": null,
+      "url": null
+     }
+    ]
+   }
+  ]
+ }
+]

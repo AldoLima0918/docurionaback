@@ -1,0 +1,868 @@
+[
+ {
+  "categoria": "Qué es la rehabilitación",
+  "pregunta": "¿Qué es la rehabilitación cardíaca?",
+  "variantes": [
+   "en qué consiste la rehabilitación cardíaca",
+   "qué significa rehabilitación cardiovascular",
+   "para qué es la rehabilitación del corazón",
+   "información sobre rehabilitación cardíaca",
+   "qué se hace en rehabilitación cardíaca",
+   "qué incluye el programa de rehabilitación"
+  ],
+  "respuesta": "Es un programa supervisado por un equipo de salud para recuperarte de un problema del corazón, sentirte mejor y reducir el riesgo de que se repita. No es solo ejercicio. Incluye:\n\n- Evaluación de tu estado y de tus riesgos.\n- Ejercicio adaptado a ti.\n- Educación sobre tu enfermedad y tus medicamentos.\n- Alimentación y control del peso.\n- Apoyo emocional.\n- Ayuda para dejar de fumar.\n- Control de la presión, el colesterol y la glucosa.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)\nAHA 2024, componentes esenciales de la rehabilitación cardíaca (Circulation 2024;150:e328)",
+  "destacada": true,
+  "enlace": null,
+  "orden": 10
+ },
+ {
+  "categoria": "Qué es la rehabilitación",
+  "pregunta": "¿Qué beneficios tiene la rehabilitación cardíaca?",
+  "variantes": [
+   "para qué sirve la rehabilitación cardíaca",
+   "funciona la rehabilitación",
+   "vale la pena hacer rehabilitación",
+   "ventajas de la rehabilitación cardíaca",
+   "por qué es importante la rehabilitación",
+   "mejora la vida la rehabilitación"
+  ],
+  "respuesta": "En personas con enfermedad de las arterias del corazón, una revisión de 107 estudios con casi 27.000 pacientes encontró que la rehabilitación basada en ejercicio:\n\n- Reduce los infartos.\n- Probablemente reduce las hospitalizaciones.\n- Puede reducir un poco la mortalidad.\n- Mejora la calidad de vida durante el primer año.\n\nTambién ayuda a recuperar la confianza para volver a moverte y a tus actividades.",
+  "fuente": "Revisión Cochrane 2026, rehabilitación cardíaca basada en ejercicio (CD001800)\nGuía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": true,
+  "enlace": null,
+  "orden": 20
+ },
+ {
+  "categoria": "Qué es la rehabilitación",
+  "pregunta": "¿Quiénes pueden hacer rehabilitación cardíaca?",
+  "variantes": [
+   "a quién le sirve la rehabilitación cardíaca",
+   "para quién está indicada la rehabilitación",
+   "quién necesita rehabilitación cardíaca",
+   "puedo hacer rehabilitación cardíaca",
+   "quién puede entrar al programa",
+   "indicaciones de la rehabilitación cardíaca"
+  ],
+  "respuesta": "Se recomienda sobre todo a personas que:\n\n- Tuvieron un infarto o una angina inestable.\n- Tienen enfermedad coronaria, con o sin stent o cirugía de bypass.\n- Tienen insuficiencia cardíaca.\n- Recibieron un trasplante de corazón o un dispositivo de asistencia.\n\nTambién puede ayudar después de una cirugía o reemplazo de válvula, con cardiopatías congénitas, fibrilación auricular, marcapasos o desfibrilador. Tu cardiólogo define si es para ti y cuándo empezar.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": true,
+  "enlace": null,
+  "orden": 30
+ },
+ {
+  "categoria": "Qué es la rehabilitación",
+  "pregunta": "¿Cuáles son las fases de la rehabilitación cardíaca?",
+  "variantes": [
+   "etapas de la rehabilitación cardíaca",
+   "cuántas fases tiene la rehabilitación",
+   "qué es la fase 1 2 3",
+   "fase uno dos y tres",
+   "qué es la prehabilitación"
+  ],
+  "respuesta": "- Fase 0, prehabilitación: preparación antes de una cirugía o un procedimiento.\n- Fase I: empieza en el hospital, con movilización temprana y educación.\n- Fase II: el programa supervisado después del alta, en un centro o en casa.\n- Fase III: mantenimiento a largo plazo de lo que aprendiste.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 40
+ },
+ {
+  "categoria": "Qué es la rehabilitación",
+  "pregunta": "¿Qué profesionales forman el equipo de rehabilitación?",
+  "variantes": [
+   "quién hace la rehabilitación cardíaca",
+   "equipo de rehabilitación cardíaca",
+   "qué especialista hace rehabilitación",
+   "con qué médico tengo que ir para rehabilitación"
+  ],
+  "respuesta": "Es un equipo de varias disciplinas. Suele incluir cardiología, fisioterapia o especialistas en ejercicio, enfermería, nutrición y psicología. La composición cambia según el centro y el país. Para empezar, habla con tu cardiólogo: es quien puede derivarte.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)\nAHA 2024, componentes esenciales de la rehabilitación cardíaca (Circulation 2024;150:e328)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 50
+ },
+ {
+  "categoria": "Qué es la rehabilitación",
+  "pregunta": "¿Cuánto dura un programa de rehabilitación cardíaca?",
+  "variantes": [
+   "cuánto tiempo dura la rehabilitación",
+   "cuántas sesiones son de rehabilitación",
+   "cuántos meses de rehabilitación",
+   "duración del programa de rehabilitación"
+  ],
+  "respuesta": "Lo habitual son unos 3 a 4 meses, aunque depende del centro y de cada persona. Cuantas más sesiones completas, mayor es el beneficio. Después conviene seguir con el ejercicio y los hábitos saludables de forma permanente.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": true,
+  "enlace": null,
+  "orden": 60
+ },
+ {
+  "categoria": "Qué es la rehabilitación",
+  "pregunta": "¿La rehabilitación puede hacerse en casa?",
+  "variantes": [
+   "rehabilitación cardíaca en casa",
+   "rehabilitación a distancia",
+   "telerrehabilitación",
+   "rehabilitación domiciliaria",
+   "no hay centro de rehabilitación cerca",
+   "rehabilitación por internet o virtual",
+   "puedo hacer rehabilitación en mi casa"
+  ],
+  "respuesta": "Sí, si la indica y la supervisa un equipo de salud. Los programas en casa dan resultados similares a los de un centro. También hay programas mixtos y a distancia.\n\nSi tu riesgo es alto, suele preferirse un centro o un programa mixto. No empieces por tu cuenta: primero necesitas una evaluación.",
+  "fuente": "Revisión Cochrane 2023, rehabilitación en casa y en un centro (CD007130)\nGuía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": true,
+  "enlace": null,
+  "orden": 70
+ },
+ {
+  "categoria": "Qué es la rehabilitación",
+  "pregunta": "¿La rehabilitación es distinta para las mujeres?",
+  "variantes": [
+   "rehabilitación cardíaca en mujeres",
+   "mujeres y rehabilitación",
+   "soy mujer puedo hacer rehabilitación"
+  ],
+  "respuesta": "Los beneficios también son para las mujeres, pero se las deriva menos de lo que corresponde. Si tuviste un problema del corazón y nadie te habló de rehabilitación, pregunta por ella a tu cardiólogo. El programa se adapta a tus necesidades y preferencias.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 80
+ },
+ {
+  "categoria": "Qué es la rehabilitación",
+  "pregunta": "¿Soy demasiado mayor para hacer rehabilitación?",
+  "variantes": [
+   "rehabilitación en adultos mayores",
+   "rehabilitación en ancianos",
+   "tengo 80 años puedo hacer rehabilitación",
+   "mi mamá es mayor puede hacer rehabilitación",
+   "edad máxima para rehabilitación cardíaca",
+   "persona frágil rehabilitación",
+   "límite de edad"
+  ],
+  "respuesta": "No. La edad, la fragilidad o tener otras enfermedades no son razones para quedarse sin rehabilitación. El programa se adapta: puede empezar suave y dar más espacio a la fuerza, el equilibrio y la nutrición.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 90
+ },
+ {
+  "categoria": "Comenzar y seguridad",
+  "pregunta": "¿Cuándo puedo empezar después de un infarto?",
+  "variantes": [
+   "cuándo empezar rehabilitación después del infarto",
+   "cuánto esperar después de un infarto",
+   "tuve un infarto cuándo empiezo la rehabilitación",
+   "cuándo comenzar la rehabilitación tras un ataque al corazón",
+   "inicio de rehabilitación post infarto",
+   "tuve un infarto puedo hacer ejercicio",
+   "cuándo puedo hacer ejercicio después de un infarto"
+  ],
+  "respuesta": "Lo ideal es comenzar el programa en los primeros 14 días después del infarto y no pasar de 30, siempre que tu médico te vea estable. El apoyo en alimentación, emociones y tabaco puede empezar sin esperar.\n\nSi ya pasó más tiempo, igual vale la pena: consulta con tu cardiólogo.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": true,
+  "enlace": null,
+  "orden": 100
+ },
+ {
+  "categoria": "Comenzar y seguridad",
+  "pregunta": "¿Cuándo puedo empezar después de una cirugía de bypass?",
+  "variantes": [
+   "rehabilitación después de cirugía de corazón",
+   "cuándo empezar después de la operación del corazón",
+   "me operaron del corazón cuándo hago rehabilitación",
+   "rehabilitación tras cirugía a corazón abierto",
+   "empezar después del bypass"
+  ],
+  "respuesta": "Después de una cirugía de bypass se recomienda empezar el programa dentro de los 28 días y no pasar de 42. El equipo que te operó revisa antes que la herida y el esternón cicatricen bien, y te dirá qué esfuerzos evitar con los brazos.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 110
+ },
+ {
+  "categoria": "Comenzar y seguridad",
+  "pregunta": "¿Es segura la rehabilitación cardíaca?",
+  "variantes": [
+   "es peligroso hacer ejercicio con problemas del corazón",
+   "tiene riesgos la rehabilitación",
+   "me puede dar un infarto haciendo ejercicio",
+   "riesgos del ejercicio en cardíacos",
+   "tengo miedo de hacer ejercicio",
+   "tengo miedo de hacer ejercicio después del infarto"
+  ],
+  "respuesta": "Sí, es segura en general cuando antes te evalúan, normalmente con una prueba de esfuerzo, y el ejercicio se ajusta a tu riesgo. Los eventos graves son muy poco frecuentes: en programas con supervisión a distancia se describe alrededor de uno por cada 50.000 horas de ejercicio.\n\nEs normal tener miedo al principio. Cuéntaselo al equipo: trabajar esa confianza es parte del programa.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": true,
+  "enlace": null,
+  "orden": 120
+ },
+ {
+  "categoria": "Comenzar y seguridad",
+  "pregunta": "¿Cuándo no se debe hacer ejercicio?",
+  "variantes": [
+   "contraindicaciones de la rehabilitación cardíaca",
+   "cuándo está contraindicado el ejercicio",
+   "quién no puede hacer rehabilitación",
+   "cuándo debo suspender el ejercicio",
+   "cuándo no puedo hacer ejercicio"
+  ],
+  "respuesta": "La mayoría de las contraindicaciones son temporales. No se debe entrenar, hasta que el médico lo autorice, cuando hay por ejemplo:\n\n- Un infarto o angina inestable muy reciente.\n- Insuficiencia cardíaca descompensada.\n- Arritmias graves sin tratar.\n- Presión arterial sin control.\n- Estrechez grave de la válvula aórtica con síntomas.\n- Inflamación aguda del corazón (miocarditis o pericarditis).\n- Fiebre o una enfermedad aguda.\n\nTampoco entrenes si en los últimos días te falta más el aire o subiste de peso rápidamente: consulta primero.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)\nGuía mexicana de rehabilitación cardiovascular 2025 (Arch Cardiol Mex 2025;95 Supl 1)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 130
+ },
+ {
+  "categoria": "Comenzar y seguridad",
+  "pregunta": "¿Qué estudios me harán antes de empezar?",
+  "variantes": [
+   "prueba de esfuerzo antes de rehabilitación",
+   "qué exámenes necesito para rehabilitación",
+   "evaluación inicial rehabilitación",
+   "qué es la prueba de esfuerzo"
+  ],
+  "respuesta": "El equipo revisa tu historia clínica, tus medicamentos, la presión, el peso y tu estado de ánimo. Normalmente se hace una prueba de esfuerzo, que mide cómo responde tu corazón mientras caminas o pedaleas, para indicarte un ejercicio seguro. También pueden evaluar tu fuerza y tu alimentación.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)\nAHA 2024, componentes esenciales de la rehabilitación cardíaca (Circulation 2024;150:e328)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 140
+ },
+ {
+  "categoria": "Comenzar y seguridad",
+  "pregunta": "¿Cuáles son los síntomas de un infarto?",
+  "variantes": [
+   "cómo saber si es un infarto",
+   "señales de un infarto",
+   "síntomas de ataque al corazón",
+   "signos de alarma del corazón",
+   "síntomas de infarto en mujeres",
+   "cómo reconocer un infarto"
+  ],
+  "respuesta": "El más frecuente es dolor, presión u opresión en el pecho. Puede ir al brazo, la espalda, el cuello o la mandíbula. También puede aparecer falta de aire, sudor frío, náuseas, mareo o cansancio extremo. En las mujeres son más frecuentes la falta de aire, las náuseas y el dolor entre los omóplatos, a veces sin dolor de pecho.\n\nSi crees que está pasando ahora, llama de inmediato al número de emergencias de tu país. No conduzcas por tu cuenta al hospital.",
+  "fuente": "Quinta definición universal de infarto 2026 (Circulation 2026;154)\nGuía ACC/AHA 2025 de síndromes coronarios agudos",
+  "destacada": true,
+  "enlace": null,
+  "orden": 150
+ },
+ {
+  "categoria": "Comenzar y seguridad",
+  "pregunta": "¿Qué es un infarto?",
+  "variantes": [
+   "qué es un ataque al corazón",
+   "qué pasa en un infarto",
+   "por qué da un infarto",
+   "diferencia entre infarto y paro cardíaco",
+   "qué es un infarto de miocardio",
+   "causas de un infarto"
+  ],
+  "respuesta": "Es el daño de una parte del músculo del corazón porque le falta sangre, casi siempre por la obstrucción de una arteria coronaria. Es distinto de un paro cardíaco, en el que el corazón deja de latir de forma eficaz. Un infarto puede provocar un paro, y por eso cada minuto cuenta.",
+  "fuente": "Quinta definición universal de infarto 2026 (Circulation 2026;154)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 160
+ },
+ {
+  "categoria": "Comenzar y seguridad",
+  "pregunta": "¿Qué es la insuficiencia cardíaca?",
+  "variantes": [
+   "síntomas de insuficiencia cardíaca",
+   "qué significa insuficiencia cardíaca",
+   "corazón débil",
+   "se me hinchan las piernas por el corazón",
+   "falla cardíaca"
+  ],
+  "respuesta": "Es cuando el corazón no logra bombear o llenarse bien para cubrir lo que el cuerpo necesita. Suele causar falta de aire con el esfuerzo o al acostarse, cansancio e hinchazón de piernas o abdomen.\n\nLa rehabilitación está recomendada en personas estables. Avisa pronto a tu médico si subes casi 2 kilos en 1 a 3 días, si te hinchas o si te falta más el aire. Si la falta de aire es intensa o aparece en reposo, acude a emergencias.",
+  "fuente": "Segunda definición universal de insuficiencia cardíaca 2026\nGuía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 170
+ },
+ {
+  "categoria": "Ejercicio",
+  "pregunta": "¿Cuánto ejercicio debo hacer?",
+  "variantes": [
+   "cuántos días a la semana hacer ejercicio",
+   "cuánto tiempo caminar al día",
+   "cuántos minutos de ejercicio",
+   "frecuencia de ejercicio recomendada",
+   "cuánta actividad física es buena para el corazón",
+   "cuánto debo caminar",
+   "cuántas veces por semana tengo que ir"
+  ],
+  "respuesta": "Para adultos en general se recomiendan 150 minutos por semana de actividad moderada, como caminar rápido, o 75 de actividad intensa, más ejercicios de fuerza al menos 2 días.\n\nEn rehabilitación lo habitual es:\n\n- Ejercicio aeróbico de 3 a 5 días por semana, hasta llegar a 30 a 60 minutos.\n- Fuerza 2 o más días por semana.\n\nSi tienes una enfermedad del corazón, tu equipo define por dónde empezar. Pasar de nada a un poco es lo que más beneficio da.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)\nACC 2026, prescripción de ejercicio para la salud cardiovascular",
+  "destacada": true,
+  "enlace": null,
+  "orden": 180
+ },
+ {
+  "categoria": "Ejercicio",
+  "pregunta": "¿Qué tipo de ejercicio es mejor para el corazón?",
+  "variantes": [
+   "qué ejercicios puedo hacer",
+   "caminar es bueno para el corazón",
+   "puedo andar en bicicleta",
+   "qué deporte es bueno para el corazón",
+   "ejercicio aeróbico",
+   "la natación es buena para el corazón",
+   "puedo nadar",
+   "puedo bailar",
+   "mejores ejercicios para cardíacos"
+  ],
+  "respuesta": "La mejor combinación es ejercicio aeróbico, como caminar, pedalear, nadar o bailar, con ejercicios de fuerza. A las personas mayores les conviene añadir equilibrio y flexibilidad. El mejor es el que disfrutas y puedes mantener, con la intensidad que te indique tu equipo.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)\nACC 2026, prescripción de ejercicio para la salud cardiovascular",
+  "destacada": false,
+  "enlace": null,
+  "orden": 190
+ },
+ {
+  "categoria": "Ejercicio",
+  "pregunta": "¿Cómo sé si estoy haciendo demasiado esfuerzo?",
+  "variantes": [
+   "a qué intensidad debo entrenar",
+   "prueba del habla ejercicio",
+   "escala de Borg",
+   "frecuencia cardíaca para entrenar",
+   "cómo medir la intensidad del ejercicio",
+   "cuánto esfuerzo es demasiado"
+  ],
+  "respuesta": "Usa la prueba del habla: a intensidad moderada puedes conversar, pero no cantar. Si no puedes decir una frase completa, baja el ritmo. Tu equipo puede darte también un rango de pulso o una escala de esfuerzo.\n\nDetente si sientes dolor en el pecho, mareo, palpitaciones o una falta de aire fuera de lo normal. Si no pasa rápido con el reposo, llama a emergencias.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 200
+ },
+ {
+  "categoria": "Ejercicio",
+  "pregunta": "¿Puedo levantar pesas?",
+  "variantes": [
+   "ejercicios de fuerza con problemas del corazón",
+   "puedo ir al gimnasio",
+   "hacer pesas después de un infarto",
+   "entrenamiento de fuerza corazón",
+   "cargar peso"
+  ],
+  "respuesta": "En general sí, con autorización y técnica adecuada. La fuerza es parte de la rehabilitación, al menos 2 días por semana, con cargas que suben poco a poco y sin aguantar la respiración. Si te operaron del corazón, espera a que tu cirujano confirme que el esternón cicatrizó.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 210
+ },
+ {
+  "categoria": "Ejercicio",
+  "pregunta": "¿Puedo hacer ejercicio intenso o por intervalos?",
+  "variantes": [
+   "HIIT con enfermedad del corazón",
+   "entrenamiento por intervalos",
+   "puedo correr después de un infarto",
+   "puedo volver a correr",
+   "ejercicio de alta intensidad"
+  ],
+  "respuesta": "Solo en casos seleccionados. El entrenamiento por intervalos de alta intensidad puede servir a personas estables, después de una evaluación y con supervisión. No lo empieces por tu cuenta. Para volver a correr, pide a tu equipo un plan progresivo.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 220
+ },
+ {
+  "categoria": "Ejercicio",
+  "pregunta": "¿Puedo hacer ejercicio si tengo marcapasos o desfibrilador?",
+  "variantes": [
+   "ejercicio con marcapasos",
+   "tengo un desfibrilador puedo hacer deporte",
+   "rehabilitación con marcapasos",
+   "ejercicio con dai"
+  ],
+  "respuesta": "Sí, con un plan adaptado. En personas con desfibrilador, el ejercicio en rehabilitación mostró buena seguridad y no aumentó las descargas. El equipo necesita saber cómo está programado tu dispositivo para fijar límites de pulso, y te dirá qué movimientos evitar las primeras semanas tras el implante.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 230
+ },
+ {
+  "categoria": "Ejercicio",
+  "pregunta": "¿Puedo hacer ejercicio si tengo un stent?",
+  "variantes": [
+   "ejercicio después de un stent",
+   "rehabilitación después de angioplastia",
+   "tengo un stent qué puedo hacer",
+   "me pusieron un stent",
+   "me hicieron un cateterismo"
+  ],
+  "respuesta": "Sí. Tener un stent es una de las razones para hacer rehabilitación. Tu cardiólogo te dirá cuándo empezar según cómo fue el procedimiento y si hubo infarto. No suspendas por tu cuenta los medicamentos que te indicaron tras el stent.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 240
+ },
+ {
+  "categoria": "Ejercicio",
+  "pregunta": "¿Puedo hacer ejercicio si tengo fibrilación auricular o arritmia?",
+  "variantes": [
+   "ejercicio con arritmia",
+   "ejercicio con fibrilación auricular",
+   "tengo arritmia puedo entrenar",
+   "tengo palpitaciones puedo hacer ejercicio"
+  ],
+  "respuesta": "Muchas personas con fibrilación auricular controlada pueden hacer ejercicio y rehabilitación. En cambio, una arritmia nueva o sin controlar obliga a parar y consultar antes. Pide a tu cardiólogo que te indique la intensidad.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 250
+ },
+ {
+  "categoria": "Ejercicio",
+  "pregunta": "¿Sirve hacer ejercicio solo el fin de semana?",
+  "variantes": [
+   "ejercicio solo sábado y domingo",
+   "guerrero de fin de semana",
+   "entrenar uno o dos días a la semana"
+  ],
+  "respuesta": "Sí, algo es mucho mejor que nada. En la población general, concentrar los 150 minutos en uno o dos días también se asocia con beneficio. Si estás en rehabilitación, es preferible repartirlo en al menos 3 días, como te indique el equipo.",
+  "fuente": "ACC 2026, prescripción de ejercicio para la salud cardiovascular\nGuía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 260
+ },
+ {
+  "categoria": "Ejercicio",
+  "pregunta": "¿Sirve el ejercicio aunque no baje de peso?",
+  "variantes": [
+   "hago ejercicio y no bajo de peso",
+   "ejercicio sin adelgazar",
+   "no pierdo peso con ejercicio"
+  ],
+  "respuesta": "Sí. La actividad física mejora la salud del corazón y la capacidad física aunque la balanza no se mueva. Procura llegar a unos 150 minutos semanales y sumar fuerza. Si además necesitas bajar de peso, la alimentación tiene un papel clave.",
+  "fuente": "ACC 2026, prescripción de ejercicio para la salud cardiovascular\nADA 2026, estándares de atención, sección 8: obesidad",
+  "destacada": false,
+  "enlace": null,
+  "orden": 270
+ },
+ {
+  "categoria": "Vida diaria",
+  "pregunta": "¿Cuándo puedo volver a trabajar?",
+  "variantes": [
+   "volver al trabajo después de un infarto",
+   "regreso laboral",
+   "puedo trabajar con problemas del corazón",
+   "cuánto tiempo de baja después de un infarto",
+   "reincorporarme al trabajo"
+  ],
+  "respuesta": "Depende de tu recuperación y del tipo de trabajo. Suele tardar más si exige esfuerzo físico. La rehabilitación, con ejercicio y orientación laboral, ayuda a volver. Pide a tu médico una valoración según las tareas que haces; a veces conviene un regreso gradual.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 280
+ },
+ {
+  "categoria": "Vida diaria",
+  "pregunta": "¿Cuándo puedo tener relaciones sexuales?",
+  "variantes": [
+   "sexo después de un infarto",
+   "actividad sexual y corazón",
+   "relaciones sexuales después de cirugía del corazón",
+   "puedo tomar viagra",
+   "sildenafil y corazón",
+   "es peligroso tener sexo con problemas del corazón"
+  ],
+  "respuesta": "El esfuerzo equivale aproximadamente al de una actividad moderada. Suele ser seguro si estás estable y completas una prueba de esfuerzo sin síntomas. Pregunta a tu médico cuándo retomarla en tu caso; es una consulta normal.\n\nImportante: los medicamentos para la erección, como el sildenafil, nunca deben combinarse con nitratos, porque la presión puede bajar de forma peligrosa. No los tomes sin consultarlo.",
+  "fuente": "Guía mexicana de rehabilitación cardiovascular 2025 (Arch Cardiol Mex 2025;95 Supl 1)\nGuía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 290
+ },
+ {
+  "categoria": "Vida diaria",
+  "pregunta": "¿Cuándo puedo volver a conducir?",
+  "variantes": [
+   "manejar después de un infarto",
+   "puedo manejar el auto",
+   "conducir después de cirugía del corazón",
+   "manejar con marcapasos"
+  ],
+  "respuesta": "Depende de tu diagnóstico, de que estés estable y del tipo de vehículo. Para conductores profesionales las reglas son más estrictas, y cada país tiene las suyas. No conduzcas hasta que tu médico te lo autorice.",
+  "fuente": "Guía mexicana de rehabilitación cardiovascular 2025 (Arch Cardiol Mex 2025;95 Supl 1)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 300
+ },
+ {
+  "categoria": "Vida diaria",
+  "pregunta": "¿Puedo viajar en avión?",
+  "variantes": [
+   "volar después de un infarto",
+   "viajar con problemas del corazón",
+   "puedo volar",
+   "viaje en avión con marcapasos",
+   "cuándo puedo viajar"
+  ],
+  "respuesta": "Si estás estable, normalmente sí, con autorización médica. No se debe volar, por ejemplo, en las 2 semanas siguientes a un infarto o a una cirugía de bypass, ni con angina inestable, insuficiencia cardíaca descompensada o arritmias sin control.\n\nPara el viaje:\n\n- Lleva tus medicamentos en el equipaje de mano y un resumen médico.\n- Si tienes un dispositivo, lleva su tarjeta.\n- Toma agua, muévete a ratos y evita el alcohol.",
+  "fuente": "Guía mexicana de rehabilitación cardiovascular 2025 (Arch Cardiol Mex 2025;95 Supl 1)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 310
+ },
+ {
+  "categoria": "Vida diaria",
+  "pregunta": "¿Cuántas horas debo dormir?",
+  "variantes": [
+   "dormir bien y corazón",
+   "cuánto dormir",
+   "es malo dormir poco para el corazón",
+   "insomnio y corazón",
+   "sueño y corazón"
+  ],
+  "respuesta": "La mayoría de los adultos necesita entre 7 y 9 horas. Dormir mal o muy poco se relaciona con más problemas del corazón. Ayuda mantener horarios regulares. Si roncas fuerte, haces pausas al respirar o despiertas agotado, consulta: puede ser apnea del sueño.",
+  "fuente": "AHA 2025, sueño y salud cardiovascular\nAHA 2022, Life's Essential 8\nGuía ACC/AHA 2026 de prevención primaria (Circulation 2026;154)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 320
+ },
+ {
+  "categoria": "Vida diaria",
+  "pregunta": "¿Es malo dormir siesta?",
+  "variantes": [
+   "siesta y corazón",
+   "puedo dormir siesta",
+   "siestas largas"
+  ],
+  "respuesta": "Una siesta corta, de menos de 30 minutos, no se ha relacionado de forma importante con problemas del corazón en menores de 60 años. Si necesitas siestas largas a diario, coméntalo con tu médico, porque puede indicar que duermes mal de noche.",
+  "fuente": "AHA 2025, sueño y salud cardiovascular",
+  "destacada": false,
+  "enlace": null,
+  "orden": 330
+ },
+ {
+  "categoria": "Vida diaria",
+  "pregunta": "¿Qué vacunas necesito si tengo una enfermedad del corazón?",
+  "variantes": [
+   "vacuna de la gripe y corazón",
+   "vacunas para cardíacos",
+   "puedo vacunarme si tengo problemas del corazón",
+   "vacuna covid corazón",
+   "vacuna neumococo"
+  ],
+  "respuesta": "Las infecciones respiratorias son más riesgosas si tienes una enfermedad del corazón. Se recomiendan:\n\n- Gripe, todos los años.\n- Neumococo.\n- COVID-19, según la pauta vigente.\n- Virus respiratorio sincitial, desde los 50 años con enfermedad del corazón y en todos desde los 75.\n- Herpes zóster, desde los 50 años.\n\nEl calendario y la disponibilidad cambian en cada país: revisa con tu médico cuáles te faltan.",
+  "fuente": "ACC 2025, vacunación en adultos con enfermedad del corazón",
+  "destacada": false,
+  "enlace": null,
+  "orden": 340
+ },
+ {
+  "categoria": "Vida diaria",
+  "pregunta": "¿Cómo puede ayudar mi familia?",
+  "variantes": [
+   "apoyo familiar en rehabilitación",
+   "cómo ayudar a un paciente cardíaco",
+   "mi papá tuvo un infarto cómo lo ayudo",
+   "consejos para cuidadores"
+  ],
+  "respuesta": "Acompañar suma mucho. Pueden ir juntos a las sesiones de educación, compartir la misma comida saludable, caminar en compañía, mantener la casa sin humo y ayudar a llevar al día los medicamentos y los turnos. También es importante aprender a reconocer los síntomas de un infarto y saber a qué número llamar.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)\nAHA 2024, componentes esenciales de la rehabilitación cardíaca (Circulation 2024;150:e328)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 350
+ },
+ {
+  "categoria": "Alimentación y hábitos",
+  "pregunta": "¿Qué debo comer para cuidar mi corazón?",
+  "variantes": [
+   "dieta para el corazón",
+   "alimentación saludable corazón",
+   "qué alimentos son buenos para el corazón",
+   "dieta mediterránea",
+   "qué comer después de un infarto",
+   "qué alimentos debo evitar",
+   "dieta para cardíacos"
+  ],
+  "respuesta": "Más de esto:\n\n- Verduras, frutas, legumbres y cereales integrales.\n- Frutos secos, pescado y aceite de oliva u otros aceites vegetales no tropicales.\n\nMenos de esto:\n\n- Sal, azúcar añadida y bebidas azucaradas.\n- Carnes rojas y procesadas.\n- Harinas refinadas, grasas saturadas y ultraprocesados.\n\nLa dieta mediterránea es una buena guía y se asocia con menos eventos del corazón. Una nutricionista puede adaptarla a tu cultura y tus otras enfermedades.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)\nAHA 2026, guía de alimentación para la salud cardiovascular",
+  "destacada": true,
+  "enlace": null,
+  "orden": 360
+ },
+ {
+  "categoria": "Alimentación y hábitos",
+  "pregunta": "¿Cuánta sal puedo consumir?",
+  "variantes": [
+   "cuánto sodio al día",
+   "sal y presión alta",
+   "comer sin sal",
+   "reducir la sal",
+   "debo dejar la sal"
+  ],
+  "respuesta": "Lo recomendable es menos de 2.300 mg de sodio al día, aproximadamente una cucharadita rasa de sal en total, y lo ideal es acercarse a 1.500 mg. La mayor parte viene del pan, los embutidos, las sopas y los productos envasados, así que mira las etiquetas. Si tienes insuficiencia cardíaca, sigue la cantidad que te indique tu médico.",
+  "fuente": "Guía AHA/ACC 2025 de hipertensión arterial (Circulation 2025;152:e114)\nAHA 2026, guía de alimentación para la salud cardiovascular",
+  "destacada": false,
+  "enlace": null,
+  "orden": 370
+ },
+ {
+  "categoria": "Alimentación y hábitos",
+  "pregunta": "¿Puedo usar sustitutos de la sal?",
+  "variantes": [
+   "sal de potasio",
+   "sal light",
+   "sal baja en sodio",
+   "reemplazar la sal"
+  ],
+  "respuesta": "Los sustitutos con potasio pueden ayudar a bajar la presión, pero no son para todos. Pueden ser peligrosos si tienes enfermedad de los riñones o tomas medicamentos que suben el potasio. Consulta con tu médico antes de usarlos.",
+  "fuente": "Guía AHA/ACC 2025 de hipertensión arterial (Circulation 2025;152:e114)\nAHA 2026, guía de alimentación para la salud cardiovascular",
+  "destacada": false,
+  "enlace": null,
+  "orden": 380
+ },
+ {
+  "categoria": "Alimentación y hábitos",
+  "pregunta": "¿Puedo tomar café?",
+  "variantes": [
+   "el café es malo para el corazón",
+   "cuánto café puedo tomar",
+   "cafeína y corazón",
+   "café y presión alta",
+   "bebidas energéticas y corazón",
+   "tomar café después de un infarto"
+  ],
+  "respuesta": "Para la mayoría de los adultos, hasta 400 mg de cafeína al día, unas 3 a 5 tazas de 240 ml, se considera seguro. El café filtrado es mejor opción, porque el que no se filtra puede subir el colesterol LDL. Evita las bebidas energéticas.\n\nSi el café te da palpitaciones, tienes una arritmia o tu presión no está controlada, pregúntale a tu médico cuánto es adecuado.",
+  "fuente": "AHA 2026, cafeína y salud cardiovascular (Circulation 2026;154)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 390
+ },
+ {
+  "categoria": "Alimentación y hábitos",
+  "pregunta": "¿Puedo tomar alcohol?",
+  "variantes": [
+   "alcohol y corazón",
+   "el vino es bueno para el corazón",
+   "puedo tomar cerveza",
+   "una copa de vino",
+   "beber alcohol después de un infarto"
+  ],
+  "respuesta": "Si no bebes, no empieces: no se recomienda el alcohol como protección para el corazón. Si bebes, cuanto menos, mejor. Puede subir la presión y afectar a tus medicamentos, así que consulta con tu médico si en tu caso conviene evitarlo por completo.",
+  "fuente": "AHA 2026, guía de alimentación para la salud cardiovascular\nGuía AHA/ACC 2025 de hipertensión arterial (Circulation 2025;152:e114)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 400
+ },
+ {
+  "categoria": "Alimentación y hábitos",
+  "pregunta": "¿Cómo puedo dejar de fumar?",
+  "variantes": [
+   "quiero dejar de fumar",
+   "cómo dejo el cigarrillo",
+   "fumo mucho",
+   "ayuda para dejar el cigarrillo",
+   "dejar el tabaco",
+   "es malo fumar después de un infarto",
+   "cuánto daña fumar al corazón",
+   "beneficios de dejar de fumar"
+  ],
+  "respuesta": "Dejarlo es de lo mejor que puedes hacer: en personas con enfermedad coronaria, reduce alrededor de un 36 % el riesgo relativo de morir. Beneficia a cualquier edad.\n\nLo que más funciona es combinar apoyo profesional con medicación indicada por un médico. Ayuda fijar una fecha, identificar qué te da ganas de fumar y avisar a tu familia. Las recaídas son frecuentes: no son un fracaso, vuelve a intentarlo. Evita también el humo de otras personas.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)\nACC 2018, tratamiento para dejar de fumar (JACC 2018;72:3332)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 410
+ },
+ {
+  "categoria": "Alimentación y hábitos",
+  "pregunta": "¿Los cigarrillos electrónicos son una buena alternativa?",
+  "variantes": [
+   "vapear es malo para el corazón",
+   "vaper",
+   "cigarro electrónico",
+   "vapeo"
+  ],
+  "respuesta": "No se recomiendan. Las guías aconsejan evitar los cigarrillos electrónicos y usar tratamientos con eficacia demostrada, como el apoyo profesional y la medicación que indique tu médico.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 420
+ },
+ {
+  "categoria": "Alimentación y hábitos",
+  "pregunta": "¿Cómo puedo bajar de peso de forma saludable?",
+  "variantes": [
+   "bajar de peso y corazón",
+   "adelgazar",
+   "obesidad y corazón",
+   "perder peso",
+   "cuánto peso debo bajar"
+  ],
+  "respuesta": "Combina una alimentación saludable que puedas mantener, con menos calorías, actividad física y apoyo para cambiar hábitos. Perder un 5 % del peso ya mejora la presión, la glucosa y otros riesgos. En algunos casos el médico puede indicar medicamentos o cirugía.",
+  "fuente": "ADA 2026, estándares de atención, sección 8: obesidad\nGuía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 430
+ },
+ {
+  "categoria": "Alimentación y hábitos",
+  "pregunta": "¿Sirven los suplementos para bajar de peso?",
+  "variantes": [
+   "pastillas naturales para adelgazar",
+   "productos naturales para bajar de peso",
+   "suplementos dietéticos",
+   "quemadores de grasa"
+  ],
+  "respuesta": "No se recomiendan. No hay pruebas claras de que los suplementos dietéticos sirvan para perder peso, y algunos pueden interferir con tus medicamentos. Cuéntale a tu médico todo lo que tomas, incluso lo natural.",
+  "fuente": "ADA 2026, estándares de atención, sección 8: obesidad",
+  "destacada": false,
+  "enlace": null,
+  "orden": 440
+ },
+ {
+  "categoria": "Presión, colesterol y medicamentos",
+  "pregunta": "¿Cuál es la presión arterial recomendada?",
+  "variantes": [
+   "presión arterial normal",
+   "cuánto debe ser mi presión",
+   "presión alta valores",
+   "meta de presión arterial",
+   "qué es la hipertensión",
+   "tengo la presión alta qué hago"
+  ],
+  "respuesta": "La meta general en el tratamiento de la hipertensión es estar por debajo de 130/80 mmHg. Tu médico puede ajustarla a tu edad y a tus otras enfermedades.\n\nAyudan menos sal, bajar de peso, moverte, limitar el alcohol y tomar los medicamentos como te los indicaron.\n\nSi tienes más de 180/120 con dolor de pecho, falta de aire, debilidad, confusión o cambios en la visión, llama a emergencias. Si es alta sin síntomas, repite la toma en reposo y contacta pronto a tu médico.",
+  "fuente": "Guía AHA/ACC 2025 de hipertensión arterial (Circulation 2025;152:e114)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 450
+ },
+ {
+  "categoria": "Presión, colesterol y medicamentos",
+  "pregunta": "¿Cómo me tomo bien la presión en casa?",
+  "variantes": [
+   "medir la presión en casa",
+   "cómo medir la presión arterial",
+   "tensiómetro",
+   "el reloj inteligente mide la presión",
+   "smartwatch presión arterial",
+   "qué aparato usar para la presión"
+  ],
+  "respuesta": "Usa un aparato automático de brazo, validado y con el manguito de tu talla. Después:\n\n- Descansa sentado al menos 5 minutos, sin hablar.\n- Apoya la espalda y los pies en el suelo, sin cruzar las piernas.\n- Anota los valores y llévalos a tu consulta.\n\nNo confíes en relojes ni aparatos sin manguito para diagnosticar o ajustar el tratamiento.",
+  "fuente": "Guía AHA/ACC 2025 de hipertensión arterial (Circulation 2025;152:e114)\nAHA 2024, componentes esenciales de la rehabilitación cardíaca (Circulation 2024;150:e328)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 460
+ },
+ {
+  "categoria": "Presión, colesterol y medicamentos",
+  "pregunta": "¿Por qué es importante controlar el colesterol?",
+  "variantes": [
+   "colesterol alto",
+   "qué es el colesterol LDL",
+   "colesterol malo",
+   "cuánto debe ser mi colesterol",
+   "meta de colesterol",
+   "para qué sirven las estatinas"
+  ],
+  "respuesta": "El colesterol LDL se deposita en las arterias y puede obstruirlas. Si ya tuviste un infarto, un stent o un bypass, bajarlo reduce el riesgo de otro evento, y las metas son más estrictas que para el resto. Las estatinas son el tratamiento principal. Tu médico te dirá cuál es tu meta y cada cuánto medirlo.",
+  "fuente": "Guía ACC/AHA 2025 de síndromes coronarios agudos\nGuía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 470
+ },
+ {
+  "categoria": "Presión, colesterol y medicamentos",
+  "pregunta": "¿Qué es la lipoproteína(a)?",
+  "variantes": [
+   "lipoproteína a",
+   "lp(a)",
+   "qué es lp a",
+   "colesterol genético",
+   "análisis de lipoproteína"
+  ],
+  "respuesta": "Es una partícula parecida al colesterol LDL, cuyo nivel depende casi por completo de la herencia. Si está alta aumenta el riesgo de enfermedad del corazón. Se recomienda medirla al menos una vez en la vida. Si la tienes elevada, tu médico será más estricto con el resto de tus factores de riesgo.",
+  "fuente": "Guía ACC/AHA 2026 de dislipidemia (resumen en JAMA 2026)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 480
+ },
+ {
+  "categoria": "Presión, colesterol y medicamentos",
+  "pregunta": "¿Puedo dejar de tomar mis medicamentos si me siento bien?",
+  "variantes": [
+   "dejar la medicación",
+   "suspender las pastillas",
+   "olvidé tomar mi medicamento",
+   "se me olvidó la pastilla",
+   "tengo que tomar pastillas toda la vida",
+   "me siento bien puedo dejar los remedios",
+   "efectos secundarios de los medicamentos"
+  ],
+  "respuesta": "No los suspendas ni cambies la dosis por tu cuenta, aunque te sientas bien: muchas veces te sientes bien gracias a ellos. Dejar algunos de golpe, como los que se indican tras un stent, puede ser peligroso.\n\nSi tienes molestias, olvidos o dudas, habla con tu médico; suele haber alternativas. Ayuda usar un pastillero y llevar una lista actualizada.",
+  "fuente": "Guía ACC/AHA 2025 de síndromes coronarios agudos\nGuía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 490
+ },
+ {
+  "categoria": "Presión, colesterol y medicamentos",
+  "pregunta": "¿La diabetes afecta al corazón?",
+  "variantes": [
+   "diabetes y corazón",
+   "azúcar alta y corazón",
+   "soy diabético puedo hacer rehabilitación",
+   "glucosa y corazón",
+   "ejercicio con diabetes"
+  ],
+  "respuesta": "Sí, aumenta el riesgo de enfermedad del corazón, y por eso controlar la glucosa, la presión y el colesterol es parte de la rehabilitación. El ejercicio ayuda, pero si usas insulina u otros medicamentos que pueden bajar el azúcar, pregunta a tu equipo cómo medirte y prevenir una hipoglucemia al entrenar.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)\nAHA 2024, componentes esenciales de la rehabilitación cardíaca (Circulation 2024;150:e328)\nADA 2026, estándares de atención, sección 8: obesidad",
+  "destacada": false,
+  "enlace": null,
+  "orden": 500
+ },
+ {
+  "categoria": "Presión, colesterol y medicamentos",
+  "pregunta": "¿Cómo prevengo un infarto?",
+  "variantes": [
+   "prevenir enfermedades del corazón",
+   "cómo cuidar el corazón",
+   "evitar otro infarto",
+   "hábitos para un corazón sano",
+   "factores de riesgo del corazón",
+   "prevención cardiovascular"
+  ],
+  "respuesta": "Hay ocho pilares para la salud del corazón:\n\n- Comer mejor.\n- Moverte más.\n- No fumar ni usar nicotina.\n- Dormir de 7 a 9 horas.\n- Mantener un peso saludable.\n- Controlar el colesterol.\n- Controlar la glucosa.\n- Controlar la presión.\n\nSi ya tuviste un infarto, suma la rehabilitación y toma tus medicamentos como te indicaron.",
+  "fuente": "AHA 2022, Life's Essential 8\nGuía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": true,
+  "enlace": null,
+  "orden": 510
+ },
+ {
+  "categoria": "Emociones",
+  "pregunta": "¿Es normal sentir tristeza o ansiedad después de un infarto?",
+  "variantes": [
+   "depresión después de un infarto",
+   "tengo miedo de que se repita",
+   "ansiedad y corazón",
+   "estoy deprimido por mi enfermedad",
+   "me siento triste",
+   "tengo ansiedad",
+   "me siento triste después de la operación",
+   "miedo a otro infarto"
+  ],
+  "respuesta": "Sí, es muy frecuente: cerca de una de cada tres personas en rehabilitación tiene síntomas de depresión o ansiedad. El miedo a que se repita también es común.\n\nNo tienes que pasarlo solo: el apoyo psicológico es parte de la rehabilitación. Pide ayuda si la tristeza o la preocupación no mejoran o te impiden hacer tu vida diaria.",
+  "fuente": "Guía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 520
+ },
+ {
+  "categoria": "Emociones",
+  "pregunta": "¿El estrés afecta al corazón?",
+  "variantes": [
+   "estrés y corazón",
+   "estoy muy estresado",
+   "cómo manejar el estrés",
+   "el estrés puede causar un infarto",
+   "relajación y corazón",
+   "meditación y corazón"
+  ],
+  "respuesta": "Sí. El estrés sostenido, la depresión y la ansiedad se relacionan con más problemas del corazón, en parte porque empeoran los hábitos, el sueño y la presión. En cambio, el optimismo y el sentido de propósito se asocian con mejor salud. Ayudan el ejercicio, dormir bien, el apoyo de otras personas, las técnicas de relajación y la terapia psicológica.",
+  "fuente": "AHA 2021, salud psicológica y corazón (Circulation 2021;143:e763)\nGuía ESC 2026 de rehabilitación cardíaca (Eur Heart J 2026;47:5631)",
+  "destacada": false,
+  "enlace": null,
+  "orden": 530
+ }
+]

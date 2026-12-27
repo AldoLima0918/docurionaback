@@ -1,94 +1,33 @@
 const express = require("express");
 const cors = require("cors");
-const { connectDB } = require("./db");
-const loginRoutes = require("./src/routes/loginRoutes");
-const paisajesRoutes = require("./src/routes/paisajesRoutes");
-const paisajesPublicosRoutes = require("./src/routes/paisajesPublicosRoutes");
+const { pool } = require("./db");
 
-const programasPublicosRoutes = require("./src/routes/programasPublicosRoutes");
-const programasRoutes = require("./src/routes/programasRoutes");
-
-const noticiasRoutes = require("./src/routes/noticiasRoutes");
-const noticiasPublicosRoutes = require("./src/routes/noticiasPublicosRoutes");
-const nosotrosRoutes = require("./src/routes/nosotrosRoutes");
-const nosotrosPublicosRoutes = require("./src/routes/nosotrosPublicosRoutes");
-const recursosRoutes = require("./src/routes/recursosRoutes");
-const recursosPublicosRoutes = require("./src/routes/recursosPublicosRoutes");
-const dashboardRoutes = require("./src/routes/dashboardRoutes");
-const contenidoPublicoRoutes = require("./src/routes/contenidoPublicoRoutes");
-const souvenirsRoutes = require("./src/routes/souvenirsRoutes");
-const souvenirsPublicosRoutes = require("./src/routes/souvenirsPublicosRoutes");
-const indicadoresRoutes = require("./src/routes/indicadoresRoutes");
-const indicadoresPublicosRoutes = require("./src/routes/indicadoresPublicosRoutes");
 const app = express();
-// En desarrollo funciona sin .env del frontend. En producción configurar
-// FRONTEND_URL en el entorno del backend con el origen real de la web.
-const allowedOrigins = ["http://localhost:8080", "https://armoniabo.netlify.app", "https://armoniabolivia.org", "https://www.armoniabolivia.org", ...(process.env.FRONTEND_URL ? [process.env.FRONTEND_URL.replace(/\/$/, "")] : [])];
-// Orígenes no autorizados: se responde sin cabeceras CORS (el navegador bloquea la
-// lectura) en vez de lanzar un error, que llenaba la consola de trazas y devolvía 500.
-const origenesAvisados = new Set();
-const corsOptions = {
-  origin(origin, callback) {
-    if (!origin || allowedOrigins.includes(origin)) return callback(null, true);
-    if (!origenesAvisados.has(origin)) {
-      origenesAvisados.add(origin);
-      console.warn(`CORS: se ignoran las peticiones del origen ${origin} (no está en la lista permitida).`);
-    }
-    return callback(null, false);
-  },
-  credentials: true,
-  methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
-  allowedHeaders: ["Content-Type", "Authorization"],
-};
+app.disable("x-powered-by");
+// Detrás del proxy del alojamiento, para que el límite de intentos use la IP real.
+if (process.env.TRUST_PROXY) app.set("trust proxy", Number(process.env.TRUST_PROXY));
 
-app.use(cors(corsOptions));
-// Varias imágenes viajan codificadas en base64 dentro del JSON.
-app.use(express.json({ limit: "50mb" }));
-app.use(express.urlencoded({ limit: "50mb", extended: true }));
+const origenes = ["http://localhost:8080", ...(process.env.FRONTEND_URL ?? "").split(",").map((u) => u.trim().replace(/\/$/, "")).filter(Boolean)];
+app.use(cors({ origin: origenes }));
+app.use(express.json({ limit: "2mb" }));
 
-app.use("/api/login", loginRoutes);
-app.use("/api/admin/paisajes", paisajesRoutes);
-app.use("/api/paisajes", paisajesPublicosRoutes);
-app.use("/api/admin/programas", programasRoutes);
-app.use("/api/programas", programasPublicosRoutes);
-app.use("/api/admin/noticias", noticiasRoutes);
-app.use("/api/noticias", noticiasPublicosRoutes);
-app.use("/api/admin/nosotros", nosotrosRoutes);
-app.use("/api/nosotros", nosotrosPublicosRoutes);
-app.use("/api/admin/recursos", recursosRoutes);
-app.use("/api/recursos", recursosPublicosRoutes);
-app.use("/api/admin/dashboard", dashboardRoutes);
-app.use("/api/contenido", contenidoPublicoRoutes);
-app.use("/api/admin/souvenirs", souvenirsRoutes);
-app.use("/api/souvenirs", souvenirsPublicosRoutes);
-app.use("/api/admin/indicadores", indicadoresRoutes);
-app.use("/api/indicadores", indicadoresPublicosRoutes);
+app.use("/api/admin", require("./src/routes/admin"));
+app.use("/api", require("./src/routes/publicas"));
+app.use((_req, res) => res.status(404).json({ message: "Ruta no encontrada." }));
 
-app.use((err, req, res, next) => {
-  console.error(err.stack || err);
-  if (err.type === "entity.too.large") {
-    return res.status(413).json({ success: false, message: "La solicitud contiene demasiados datos o imágenes." });
-  }
-  res.status(500).json({
-    success: false,
-    message: "Error interno del servidor",
-    error: process.env.NODE_ENV === "development" ? err.message : undefined,
-  });
+app.use((err, _req, res, _next) => {
+  if (err.code === "LIMIT_FILE_SIZE") return res.status(413).json({ message: "El archivo es demasiado grande." });
+  if (err.type === "entity.too.large") return res.status(413).json({ message: "El contenido es demasiado largo." });
+  const estado = err.estado ?? (err.status >= 400 && err.status < 500 ? err.status : 500);
+  if (estado === 500) console.error(err);
+  return res.status(estado).json({ message: err.estado ? err.message : estado === 500 ? "Ocurrió un error en el servidor. Inténtalo de nuevo." : "Solicitud no válida." });
 });
 
-app.use((req, res) => {
-  res.status(404).json({ success: false, message: `Ruta no encontrada: ${req.originalUrl}` });
-});
+if (require.main === module) {
+  pool.query("SELECT 1").then(() => {
+    const puerto = process.env.PORT || 5000;
+    app.listen(puerto, () => console.log(`Servidor del Consejo en el puerto ${puerto}`));
+  }).catch((e) => { console.error("No se pudo conectar a PostgreSQL:", e.message); process.exit(1); });
+}
 
-const startServer = async () => {
-  try {
-    await connectDB();
-    const PORT = process.env.PORT || 5000;
-    app.listen(PORT, () => console.log(`Servidor corriendo en el puerto ${PORT}`));
-  } catch (error) {
-    console.error("Error al iniciar el servidor:", error);
-    process.exit(1);
-  }
-};
-
-startServer();
+module.exports = app;

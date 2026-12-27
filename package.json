@@ -1,36 +1,35 @@
 {
-  "name": "libreriamaiteback",
+  "name": "consejo-rehabilitacion-siac-api",
   "version": "1.0.0",
-  "description": "",
-  "homepage": "https://github.com/SpiderLabsSRL/LibreriaMaiteBack#readme",
-  "bugs": {
-    "url": "https://github.com/SpiderLabsSRL/LibreriaMaiteBack/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/SpiderLabsSRL/LibreriaMaiteBack.git"
-  },
+  "description": "API del Consejo de Rehabilitación Cardíaca de la SIAC",
   "license": "ISC",
-  "author": "",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "dev": "nodemon index.js"
+    "dev": "nodemon index.js",
+    "db": "node scripts/preparar-db.js",
+    "admin": "node scripts/crear-admin.js",
+    "test": "node --test",
+    "ejemplos": "node scripts/ejemplos.js",
+    "ejemplos:quitar": "node scripts/ejemplos.js quitar"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1181.0",
-    "axios": "^1.10.0",
-    "bcrypt": "^6.0.0",
+    "@anthropic-ai/sdk": "^1.25.0",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",
     "dotenv": "^16.5.0",
-    "express": "^4.22.1",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.6",
     "jsonwebtoken": "^9.0.2",
     "multer": "^2.0.2",
-    "nodemailer": "^8.0.4",
-    "nodemon": "^3.1.14",
     "pg": "^8.16.1",
-    "sharp": "^0.34.5"
+    "sanitize-html": "^2.19.0",
+    "sharp": "^0.35.6",
+    "unpdf": "^3.1.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
