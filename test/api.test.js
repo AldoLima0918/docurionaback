@@ -34,6 +34,7 @@ before(async () => {
   idUsuario = cuenta.id_usuario;
 });
 after(async () => {
+  await pool.query("DELETE FROM traduccion WHERE original LIKE 'Prueba automática%'");
   await pool.query("DELETE FROM formacion WHERE id = ANY($1::bigint[])", [creados]);
   await pool.query("DELETE FROM articulo WHERE id = ANY($1::bigint[])", [articulos]);
   await pool.query("DELETE FROM evento WHERE id = ANY($1::bigint[])", [eventos]);
@@ -202,6 +203,51 @@ test("el asistente reconoce urgencias y no indica dosis", async () => {
   assert.match((await asistente.preguntar({ pregunta: "¿Qué dosis de atorvastatina tomo?" }, null)).respuesta, /No puedo indicar dosis/);
   assert.equal((await pedir("/asistente", { metodo: "POST", cuerpo: { pregunta: " " }, auth: false })).estado, 400);
   assert.equal((await pedir("/asistente", { metodo: "POST", cuerpo: { pregunta: "a".repeat(501) }, auth: false })).estado, 400);
+});
+
+test("el asistente responde y avisa de urgencias en inglés y portugués", async () => {
+  const en = (pregunta) => pedir("/asistente?idioma=en", { metodo: "POST", cuerpo: { pregunta }, auth: false });
+  const pt = (pregunta) => pedir("/asistente?idioma=pt", { metodo: "POST", cuerpo: { pregunta }, auth: false });
+  assert.match((await en("Can I drink coffee?")).datos.respuesta, /400 mg of caffeine/);
+  assert.match((await pt("Posso tomar café?")).datos.respuesta, /400 mg de cafeína por dia/);
+  assert.match((await en("What dose of atorvastatin should I take?")).datos.respuesta, /can't give doses/);
+  const menu = (await pedir("/asistente?idioma=pt", { auth: false })).datos;
+  assert.match((await pedir(`/asistente/${menu.destacadas[0].id}?idioma=pt`, { auth: false })).datos.respuesta, / é | não | ão |ção/);
+  // Las señales se reconocen en los tres idiomas, sin importar el de la página.
+  for (const t of ["My chest hurts", "I can't breathe", "I think I'm having a heart attack", "sudden weakness in one arm", "slurred speech", "Estou com dor no peito", "Meu pai desmaiou", "fraqueza em um braço", "fala enrolada", "debilidad repentina en un brazo", "mi mamá habla raro", "I want to die", "Quero me matar"]) {
+    for (const idioma of ["es", "en", "pt"]) assert.equal((await asistente.preguntar({ pregunta: t, idioma }, null, idioma)).tipo, "urgencia", `${idioma}: ${t}`);
+  }
+  for (const t of ["Can I have sex after a heart attack?", "What are the symptoms of a heart attack?", "Quais são os sintomas de um infarto?", "Posso dirigir depois de um infarto?"]) {
+    assert.notEqual((await asistente.preguntar({ pregunta: t }, null)).tipo, "urgencia", t);
+  }
+});
+
+test("el sitio entrega el contenido traducido y dice lo que falta", async () => {
+  const { datos } = await crear({ titulo: "Prueba automática de idiomas", contenido: "<p>Prueba automática con <strong>negrita</strong>.</p>" });
+  const ruta = `/admin/traducciones/formacion/${datos.id}`;
+  const { slug } = (await pedir(`/admin/formacion/${datos.id}`)).datos;
+  let f = (await pedir(`/formacion/${slug}?idioma=en`, { auth: false })).datos;
+  assert.equal(f.titulo, "Prueba automática de idiomas");
+  assert.equal(f.traduccion.estado, "pendiente");
+  const { fragmentos } = (await pedir(ruta)).datos;
+  assert.equal(fragmentos.length, 2);
+  const rico = fragmentos.find((x) => x.rico).original;
+  const textos = [{ original: "Prueba automática de idiomas", texto: "Language test" }, { original: rico, texto: "Test with <strong>bold</strong><script>alert(1)</script>." }];
+  assert.equal((await pedir(ruta, { metodo: "PUT", cuerpo: { idioma: "en", textos } })).estado, 204);
+  f = (await pedir(`/formacion/${slug}?idioma=en`, { auth: false })).datos;
+  assert.equal(f.titulo, "Language test");
+  assert.equal(f.contenido, "<p>Test with <strong>bold</strong>.</p>");
+  assert.deepEqual(f.traduccion, { estado: "completa", automatica: false });
+  assert.ok((await pedir("/formacion?idioma=en", { auth: false })).datos.some((x) => x.titulo === "Language test"));
+  assert.equal((await pedir(`/formacion/${slug}`, { auth: false })).datos.titulo, "Prueba automática de idiomas");
+  const avance = (await pedir("/admin/traducciones")).datos.fichas.find((x) => x.ruta === "formacion" && x.id === Number(datos.id));
+  assert.deepEqual([avance.total, avance.en, avance.pt], [2, 2, 0]);
+  // Un texto vacío quita la traducción; uno que ya no está en la ficha se rechaza.
+  await pedir(ruta, { metodo: "PUT", cuerpo: { idioma: "en", textos: [{ original: rico, texto: "" }] } });
+  assert.equal((await pedir(`/formacion/${slug}?idioma=en`, { auth: false })).datos.traduccion.estado === "completa", false);
+  assert.equal((await pedir(ruta, { metodo: "PUT", cuerpo: { idioma: "en", textos: [{ original: "otro", texto: "x" }] } })).estado, 400);
+  assert.equal((await pedir(ruta, { metodo: "PUT", cuerpo: { idioma: "fr", textos: [] } })).estado, 400);
+  assert.equal((await pedir(ruta, { auth: false })).estado, 401);
 });
 
 test("con IA responde desde la biblioteca, exige fuentes y resiste fallos", async () => {

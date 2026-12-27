@@ -2,6 +2,8 @@
 const Anthropic = require("@anthropic-ai/sdk");
 const { buscarPasajes } = require("./biblioteca");
 
+const { TEXTOS } = require("./asistente-idiomas");
+
 const MODELO = "claude-opus-5-6";
 let cliente;
 function crearCliente() {
@@ -40,7 +42,7 @@ Cómo tratar los temas de salud:
 - Si corresponde, recuerda qué síntomas obligan a llamar a emergencias.
 
 Cómo escribir:
-- En español sencillo, tratando de «tú», con frases cortas y sin siglas ni tecnicismos sin explicar.
+- En lenguaje sencillo y cercano (en español, de «tú»; en portugués de Brasil, de «você»), con frases cortas y sin siglas ni tecnicismos sin explicar.
 - Empieza por la respuesta. Usa entre 40 y 140 palabras.
 - Texto plano: párrafos separados por una línea en blanco y, si ayuda, listas con «- ». Sin negritas, títulos ni enlaces.
 - No menciones «las fuentes», «los pasajes» ni los números en el texto. Pon en «fuentes» los números que usaste.
@@ -64,11 +66,12 @@ async function pedir(anthropic, system, contenido, schema, effort) {
 
 const sinRespuesta = (respuesta) => ({ tipo: "sin_respuesta", respuesta, fuentes: [], enlace: null, sugerencias: [] });
 
-async function responder(anthropic, { pregunta, historial, preguntas, cercanas }) {
+async function responder(anthropic, { pregunta, historial, preguntas, cercanas, idioma = "es" }) {
+  const T = TEXTOS[idioma];
   const conversacion = JSON.stringify([...historial, { autor: "persona", texto: pregunta }]);
   const plan = await pedir(anthropic, INSTRUCCIONES_PLAN, `<conversacion>${conversacion}</conversacion>`, PLAN, "low");
   if (plan.clase === "urgencia") return { tipo: "urgencia", respuesta: "", fuentes: [], enlace: null, sugerencias: [] };
-  if (plan.clase === "fuera_de_tema") return sinRespuesta("Solo puedo ayudarte con rehabilitación cardíaca, salud del corazón y las actividades del Consejo. ¿Tienes alguna duda sobre eso?");
+  if (plan.clase === "fuera_de_tema") return sinRespuesta(T.fueraDeTema);
 
   const pasajes = await buscarPasajes(plan.busqueda_es.slice(0, 8), plan.busqueda_en.slice(0, 8));
   const delSitio = preguntas.filter((p) => p.id.startsWith("sitio-") && !cercanas.includes(p));
@@ -77,11 +80,11 @@ async function responder(anthropic, { pregunta, historial, preguntas, cercanas }
     ...pasajes.map((p) => ({ origen: "documento", titulo: p.titulo, texto: p.texto, citas: [[p.titulo, p.cita, p.pagina && `pág. ${p.pagina} del PDF`].filter(Boolean).join(". ")] })),
   ];
   const lista = fuentes.map((f, i) => `<fuente numero="${i + 1}" origen="${f.origen}" titulo=${JSON.stringify(f.titulo)}>\n${f.texto}\n</fuente>`).join("\n");
-  const r = await pedir(anthropic, INSTRUCCIONES_RESPUESTA, `<fuentes>\n${lista}\n</fuentes>\n\n<conversacion>${conversacion}</conversacion>\n\nPregunta que debes responder: ${plan.pregunta}`, RESPUESTA, "medium");
+  const r = await pedir(anthropic, INSTRUCCIONES_RESPUESTA, `<fuentes>\n${lista}\n</fuentes>\n\n<conversacion>${conversacion}</conversacion>\n\nPregunta que debes responder: ${plan.pregunta}\nEscribe la respuesta en ${{ es: "español", en: "inglés", pt: "portugués de Brasil" }[idioma]}.`, RESPUESTA, "medium");
   const usadas = [...new Set(r.fuentes)].map((n) => fuentes[n - 1]).filter(Boolean);
   // Una respuesta sin fuente no se muestra.
-  if (!r.encontrada || !r.respuesta.trim() || !usadas.length) return sinRespuesta("No encontré una respuesta confiable en la bibliografía del Consejo y prefiero no adivinar. Consúltalo con tu médico o prueba con otras palabras.");
+  if (!r.encontrada || !r.respuesta.trim() || !usadas.length) return sinRespuesta(T.sinFuente);
   return { tipo: "respuesta", respuesta: r.respuesta.trim(), fuentes: [...new Set(usadas.flatMap((f) => f.citas))].slice(0, 5), enlace: usadas.find((f) => f.enlace)?.enlace ?? null, sugerencias: [] };
 }
 
-module.exports = { crearCliente, responder };
+module.exports = { MODELO, crearCliente, responder };

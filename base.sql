@@ -181,3 +181,15 @@ CREATE TABLE IF NOT EXISTS consulta (
   creado TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS consulta_creado ON consulta (creado);
+
+-- Traducciones del contenido al inglés y al portugués, párrafo por párrafo. La clave es el md5 del texto en español.
+CREATE TABLE IF NOT EXISTS traduccion (
+  idioma VARCHAR(2) NOT NULL CHECK (idioma IN ('en', 'pt')),
+  clave CHAR(32) NOT NULL,
+  original TEXT NOT NULL,
+  texto TEXT NOT NULL CHECK (btrim(texto) <> ''),
+  -- true mientras ninguna persona la haya revisado en el panel.
+  automatica BOOLEAN NOT NULL DEFAULT false,
+  creado TIMESTAMPTZ NOT NULL DEFAULT now(),
+  PRIMARY KEY (idioma, clave)
+);

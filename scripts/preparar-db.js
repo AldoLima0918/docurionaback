@@ -7,6 +7,7 @@ const { pool, configuracion } = require("../db");
 const { guardarImagen, guardarOriginal } = require("../src/services/archivos");
 const { crearSlug } = require("../src/services/recursos");
 const { guardarDocumento } = require("../src/services/biblioteca");
+const { sembrarTraducciones } = require("../src/services/traducciones");
 
 const raiz = path.join(__dirname, "..");
 const leer = (n) => JSON.parse(fs.readFileSync(path.join(raiz, "semilla", n), "utf8"));
@@ -97,6 +98,9 @@ async function sembrar(client) {
     for (const d of JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(raiz, "semilla", "biblioteca.json.gz"))))) await guardarDocumento(client, d);
     console.log("Biblioteca del asistente cargada.");
   }
+  // Solo agrega lo que falta: nunca pisa una traducción corregida desde el panel.
+  const nuevas = await sembrarTraducciones(client, leer("traducciones.json"));
+  if (nuevas) console.log(`Traducciones cargadas: ${nuevas}.`);
 }
 
 (async () => {
